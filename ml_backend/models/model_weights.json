@@ -1,0 +1,12 @@
+﻿{
+  "model_type": "unscaled_linear_regression",
+  "status": "phase0_placeholder",
+  "sklearn_version": "1.6.1",
+  "b0": 0.0,
+  "b1": 1.0,
+  "b2": 3.0,
+  "b3": 0.0,
+  "use_humidity": false,
+  "b4": 0.0,
+  "features": ["water_level_now", "rise_speed", "rain_value"]
+}
