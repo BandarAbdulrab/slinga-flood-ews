@@ -67,7 +67,7 @@ class AuthoritativeRiskMachine:
 
 
 def load_weights(path: str) -> dict:
-    with open(path, "r", encoding="utf-8") as f:
+    with open(path, "r", encoding="utf-8-sig") as f:
         weights = json.load(f)
     print(
         f"[ML] Loaded weights ({weights.get('status', 'trained')}): "

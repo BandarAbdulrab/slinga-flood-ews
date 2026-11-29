@@ -1,4 +1,4 @@
-﻿{
+{
   "model_type": "unscaled_linear_regression",
   "status": "phase0_placeholder",
   "sklearn_version": "1.6.1",
@@ -8,5 +8,9 @@
   "b3": 0.0,
   "use_humidity": false,
   "b4": 0.0,
-  "features": ["water_level_now", "rise_speed", "rain_value"]
+  "features": [
+    "water_level_now",
+    "rise_speed",
+    "rain_value"
+  ]
 }
