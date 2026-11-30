@@ -1,0 +1,48 @@
+
+green LED short in 1a and long in 2a
+yellow LED short in 4a and long in 5a
+red LED short in 7a and long in 8a
+male-male wire from 1e to 4f
+male-male wire from 4e to 4g
+male-male wire from 7e 4h
+male-female wire from 4j to D16G
+220 Ω resistor from 2e to 2f
+220 Ω resistor from 5e to 5f
+220 Ω resistor from 8e to 8f
+male-female wire from 2j to D16S
+male-female wire from 5j to D17S
+male-female wire from 8j to D18S
+
+DHT22 + in 11a, out in 12a, and - in 13a
+male-female wire from 11e to D4V
+male-female wire from 12e to D4S
+male-female wire from 13e to D4G
+
+buzzer VCC in 16a, I/O in 17a, and GND in 18a
+male-female wire from 16e to D19V
+male-female wire from 17e to D19S
+male-female wire from 18e to D19G
+
+FC-37 smaller module A0 -> female-male wire -> 21f
+FC-37 smaller module GND -> female-male wire -> 22f
+FC-37 smaller module VCC -> female-male wire -> 23f
+male-female wire from 21j to D34S
+male-female wire from 22j to D34G
+male-female wire from 23j to D34V
+
+float switch -> female-male wire -> to 24f and 25f 
+male-female wire from 24j to D25S
+male-female wire from 25j to D25G
+
+HC-SR04-P VCC -> female-male wire -> female-male wire -> female-male wire -> 26f
+HC-SR04-P trig -> female-male wire -> female-male wire -> female-male wire -> 27f
+HC-SR04-P echo -> female-male wire -> female-male wire -> female-male wire -> 28f
+HC-SR04-P GND -> female-male wire -> female-male wire -> female-male wire -> 29f
+male-female wire from 26j to D13V
+male-female wire from 27j to D13S
+male-female wire from 28j to D14S
+male-female wire from 29j to D13G
+
+FC-37 smaller module -> female-male wire -> female-male wire -> female-female wire -> FC-37 rain pad
+
+*can use hot glue for stronger connections wherever needed -never on pins-

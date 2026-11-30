@@ -1,0 +1,3250 @@
+=== SLINGA FLOOD EWS — PHASE 0 VERIFIED FILE TREE ===
+.gitignore
+docs\citation_cheat_card.md
+docs\Connections.txt
+docs\IoT blueprint.drawio
+docs\Proposal_Proyek_IoT_Banjir_Desa_Slinga_Kelompok5.docx
+docs\Proposal_Sistem_Peringatan_Dini_Banjir_IoT_Desa_Slinga.pptx
+docs\Screenshot 2026-11-30 084236.png
+docs\Slinga_Flood_EWS_Master_Plan.md
+docs\SPEC_MQTT_AND_PINOUT.md
+docs\Surat Observasi Matakuliah.pdf
+docs\tank_rig_blueprint.png
+docs\wiring_diagram.png
+docs\dinas_photos\5db982c7-753f-4fcc-baa7-d2077b39aff3.jpg
+docs\dinas_photos\a8ad22bc-e6d9-40ac-98f9-882233ed8c21.jpg
+docs\dinas_photos\ff8e7a92-273f-48b2-b119-ed7e4d6261d8.jpg
+firmware\main_mqtt\diagram.json
+firmware\main_mqtt\libraries.txt
+firmware\main_mqtt\main_mqtt.ino
+firmware\main_mqtt\platformio.ini
+firmware\main_mqtt\wokwi.toml
+firmware\sensor_test\platformio.ini
+firmware\sensor_test\sensor_test.ino
+flutter_app\.flutter-plugins-dependencies
+flutter_app\.gitignore
+flutter_app\.metadata
+flutter_app\analysis_options.yaml
+flutter_app\pubspec.lock
+flutter_app\pubspec.yaml
+flutter_app\README.md
+flutter_app\slinga_flood_ews.iml
+flutter_app\android\.gitignore
+flutter_app\android\build.gradle.kts
+flutter_app\android\gradle.properties
+flutter_app\android\gradlew
+flutter_app\android\gradlew.bat
+flutter_app\android\local.properties
+flutter_app\android\settings.gradle.kts
+flutter_app\android\slinga_flood_ews_android.iml
+flutter_app\android\app\build.gradle.kts
+flutter_app\android\app\src\debug\AndroidManifest.xml
+flutter_app\android\app\src\main\AndroidManifest.xml
+flutter_app\android\app\src\main\java\io\flutter\plugins\GeneratedPluginRegistrant.java
+flutter_app\android\app\src\main\kotlin\id\uinsaizu\k5\slinga_flood_ews\MainActivity.kt
+flutter_app\android\app\src\main\res\drawable\launch_background.xml
+flutter_app\android\app\src\main\res\drawable-v21\launch_background.xml
+flutter_app\android\app\src\main\res\mipmap-hdpi\ic_launcher.png
+flutter_app\android\app\src\main\res\mipmap-mdpi\ic_launcher.png
+flutter_app\android\app\src\main\res\mipmap-xhdpi\ic_launcher.png
+flutter_app\android\app\src\main\res\mipmap-xxhdpi\ic_launcher.png
+flutter_app\android\app\src\main\res\mipmap-xxxhdpi\ic_launcher.png
+flutter_app\android\app\src\main\res\values\styles.xml
+flutter_app\android\app\src\main\res\values-night\styles.xml
+flutter_app\android\app\src\profile\AndroidManifest.xml
+flutter_app\android\gradle\wrapper\gradle-wrapper.jar
+flutter_app\android\gradle\wrapper\gradle-wrapper.properties
+flutter_app\ios\.gitignore
+flutter_app\ios\Flutter\AppFrameworkInfo.plist
+flutter_app\ios\Flutter\Debug.xcconfig
+flutter_app\ios\Flutter\flutter_export_environment.sh
+flutter_app\ios\Flutter\Generated.xcconfig
+flutter_app\ios\Flutter\Release.xcconfig
+flutter_app\ios\Flutter\ephemeral\.swift_pm.lock
+flutter_app\ios\Flutter\ephemeral\flutter_lldbinit
+flutter_app\ios\Flutter\ephemeral\flutter_lldb_helper.py
+flutter_app\ios\Flutter\ephemeral\flutter_native_integration.env
+flutter_app\ios\Flutter\ephemeral\Packages\FlutterGeneratedPluginSwiftPackage\Package.swift
+flutter_app\ios\Flutter\ephemeral\Packages\FlutterGeneratedPluginSwiftPackage\Sources\FlutterGeneratedPluginSwiftPackage\FlutterGeneratedPluginSwiftPackage.swift
+flutter_app\ios\Runner\AppDelegate.swift
+flutter_app\ios\Runner\GeneratedPluginRegistrant.h
+flutter_app\ios\Runner\GeneratedPluginRegistrant.m
+flutter_app\ios\Runner\Info.plist
+flutter_app\ios\Runner\Runner-Bridging-Header.h
+flutter_app\ios\Runner\SceneDelegate.swift
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Contents.json
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-1024x1024@1x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-20x20@1x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-20x20@2x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-20x20@3x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-29x29@1x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-29x29@2x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-29x29@3x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-40x40@1x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-40x40@2x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-40x40@3x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-60x60@2x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-60x60@3x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-76x76@1x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-76x76@2x.png
+flutter_app\ios\Runner\Assets.xcassets\AppIcon.appiconset\Icon-App-83.5x83.5@2x.png
+flutter_app\ios\Runner\Assets.xcassets\LaunchImage.imageset\Contents.json
+flutter_app\ios\Runner\Assets.xcassets\LaunchImage.imageset\LaunchImage.png
+flutter_app\ios\Runner\Assets.xcassets\LaunchImage.imageset\LaunchImage@2x.png
+flutter_app\ios\Runner\Assets.xcassets\LaunchImage.imageset\LaunchImage@3x.png
+flutter_app\ios\Runner\Assets.xcassets\LaunchImage.imageset\README.md
+flutter_app\ios\Runner\Base.lproj\LaunchScreen.storyboard
+flutter_app\ios\Runner\Base.lproj\Main.storyboard
+flutter_app\ios\Runner.xcodeproj\project.pbxproj
+flutter_app\ios\Runner.xcodeproj\project.xcworkspace\contents.xcworkspacedata
+flutter_app\ios\Runner.xcodeproj\project.xcworkspace\xcshareddata\IDEWorkspaceChecks.plist
+flutter_app\ios\Runner.xcodeproj\project.xcworkspace\xcshareddata\WorkspaceSettings.xcsettings
+flutter_app\ios\Runner.xcodeproj\xcshareddata\xcschemes\Runner.xcscheme
+flutter_app\ios\Runner.xcworkspace\contents.xcworkspacedata
+flutter_app\ios\Runner.xcworkspace\xcshareddata\IDEWorkspaceChecks.plist
+flutter_app\ios\Runner.xcworkspace\xcshareddata\WorkspaceSettings.xcsettings
+flutter_app\ios\RunnerTests\RunnerTests.swift
+flutter_app\lib\main.dart
+flutter_app\linux\.gitignore
+flutter_app\linux\CMakeLists.txt
+flutter_app\linux\flutter\CMakeLists.txt
+flutter_app\linux\flutter\generated_plugins.cmake
+flutter_app\linux\flutter\generated_plugin_registrant.cc
+flutter_app\linux\flutter\generated_plugin_registrant.h
+flutter_app\linux\runner\CMakeLists.txt
+flutter_app\linux\runner\main.cc
+flutter_app\linux\runner\my_application.cc
+flutter_app\linux\runner\my_application.h
+flutter_app\macos\.gitignore
+flutter_app\macos\Flutter\Flutter-Debug.xcconfig
+flutter_app\macos\Flutter\Flutter-Release.xcconfig
+flutter_app\macos\Flutter\GeneratedPluginRegistrant.swift
+flutter_app\macos\Flutter\ephemeral\.swift_pm.lock
+flutter_app\macos\Flutter\ephemeral\Flutter-Generated.xcconfig
+flutter_app\macos\Flutter\ephemeral\flutter_export_environment.sh
+flutter_app\macos\Flutter\ephemeral\flutter_native_integration.env
+flutter_app\macos\Flutter\ephemeral\Packages\FlutterGeneratedPluginSwiftPackage\Package.swift
+flutter_app\macos\Flutter\ephemeral\Packages\FlutterGeneratedPluginSwiftPackage\Sources\FlutterGeneratedPluginSwiftPackage\FlutterGeneratedPluginSwiftPackage.swift
+flutter_app\macos\Runner\AppDelegate.swift
+flutter_app\macos\Runner\DebugProfile.entitlements
+flutter_app\macos\Runner\Info.plist
+flutter_app\macos\Runner\MainFlutterWindow.swift
+flutter_app\macos\Runner\Release.entitlements
+flutter_app\macos\Runner\Assets.xcassets\AppIcon.appiconset\app_icon_1024.png
+flutter_app\macos\Runner\Assets.xcassets\AppIcon.appiconset\app_icon_128.png
+flutter_app\macos\Runner\Assets.xcassets\AppIcon.appiconset\app_icon_16.png
+flutter_app\macos\Runner\Assets.xcassets\AppIcon.appiconset\app_icon_256.png
+flutter_app\macos\Runner\Assets.xcassets\AppIcon.appiconset\app_icon_32.png
+flutter_app\macos\Runner\Assets.xcassets\AppIcon.appiconset\app_icon_512.png
+flutter_app\macos\Runner\Assets.xcassets\AppIcon.appiconset\app_icon_64.png
+flutter_app\macos\Runner\Assets.xcassets\AppIcon.appiconset\Contents.json
+flutter_app\macos\Runner\Base.lproj\MainMenu.xib
+flutter_app\macos\Runner\Configs\AppInfo.xcconfig
+flutter_app\macos\Runner\Configs\Debug.xcconfig
+flutter_app\macos\Runner\Configs\Release.xcconfig
+flutter_app\macos\Runner\Configs\Warnings.xcconfig
+flutter_app\macos\Runner.xcodeproj\project.pbxproj
+flutter_app\macos\Runner.xcodeproj\project.xcworkspace\xcshareddata\IDEWorkspaceChecks.plist
+flutter_app\macos\Runner.xcodeproj\xcshareddata\xcschemes\Runner.xcscheme
+flutter_app\macos\Runner.xcworkspace\contents.xcworkspacedata
+flutter_app\macos\Runner.xcworkspace\xcshareddata\IDEWorkspaceChecks.plist
+flutter_app\macos\RunnerTests\RunnerTests.swift
+flutter_app\test\widget_test.dart
+flutter_app\web\favicon.png
+flutter_app\web\index.html
+flutter_app\web\manifest.json
+flutter_app\web\icons\Icon-192.png
+flutter_app\web\icons\Icon-512.png
+flutter_app\web\icons\Icon-maskable-192.png
+flutter_app\web\icons\Icon-maskable-512.png
+flutter_app\windows\.gitignore
+flutter_app\windows\CMakeLists.txt
+flutter_app\windows\flutter\CMakeLists.txt
+flutter_app\windows\flutter\generated_plugins.cmake
+flutter_app\windows\flutter\generated_plugin_registrant.cc
+flutter_app\windows\flutter\generated_plugin_registrant.h
+flutter_app\windows\runner\CMakeLists.txt
+flutter_app\windows\runner\flutter_window.cpp
+flutter_app\windows\runner\flutter_window.h
+flutter_app\windows\runner\main.cpp
+flutter_app\windows\runner\resource.h
+flutter_app\windows\runner\runner.exe.manifest
+flutter_app\windows\runner\Runner.rc
+flutter_app\windows\runner\utils.cpp
+flutter_app\windows\runner\utils.h
+flutter_app\windows\runner\win32_window.cpp
+flutter_app\windows\runner\win32_window.h
+flutter_app\windows\runner\resources\app_icon.ico
+ml_backend\csv_logger.py
+ml_backend\fake_esp32.py
+ml_backend\ml_predictor.py
+ml_backend\mosquitto_slinga.conf
+ml_backend\requirements.txt
+ml_backend\train_flood_ml.ipynb
+ml_backend\train_flood_ml.py
+ml_backend\models\model_weights.json
+
+========================================================================
+FILE: ml_backend\requirements.txt
+========================================================================
+# Pinned to match Google Colab runtime (verified Stage 0A, Step 5)
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+joblib==1.6.0
+paho-mqtt==2.1.0
+
+========================================================================
+FILE: ml_backend\mosquitto_slinga.conf
+========================================================================
+listener 1883 0.0.0.0
+allow_anonymous true
+
+
+========================================================================
+FILE: ml_backend\models\model_weights.json
+========================================================================
+{
+  "model_type": "unscaled_linear_regression",
+  "status": "phase0_placeholder",
+  "sklearn_version": "1.6.1",
+  "b0": 0.0,
+  "b1": 1.0,
+  "b2": 3.0,
+  "b3": 0.0,
+  "use_humidity": false,
+  "b4": 0.0,
+  "features": [
+    "water_level_now",
+    "rise_speed",
+    "rain_value"
+  ]
+}
+
+========================================================================
+FILE: docs\Connections.txt
+========================================================================
+
+green LED short in 1a and long in 2a
+yellow LED short in 4a and long in 5a
+red LED short in 7a and long in 8a
+male-male wire from 1e to 4f
+male-male wire from 4e to 4g
+male-male wire from 7e 4h
+male-female wire from 4j to D16G
+220 Ω resistor from 2e to 2f
+220 Ω resistor from 5e to 5f
+220 Ω resistor from 8e to 8f
+male-female wire from 2j to D16S
+male-female wire from 5j to D17S
+male-female wire from 8j to D18S
+
+DHT22 + in 11a, out in 12a, and - in 13a
+male-female wire from 11e to D4V
+male-female wire from 12e to D4S
+male-female wire from 13e to D4G
+
+buzzer VCC in 16a, I/O in 17a, and GND in 18a
+male-female wire from 16e to D19V
+male-female wire from 17e to D19S
+male-female wire from 18e to D19G
+
+FC-37 smaller module A0 -> female-male wire -> 21f
+FC-37 smaller module GND -> female-male wire -> 22f
+FC-37 smaller module VCC -> female-male wire -> 23f
+male-female wire from 21j to D34S
+male-female wire from 22j to D34G
+male-female wire from 23j to D34V
+
+float switch -> female-male wire -> to 24f and 25f 
+male-female wire from 24j to D25S
+male-female wire from 25j to D25G
+
+HC-SR04-P VCC -> female-male wire -> female-male wire -> female-male wire -> 26f
+HC-SR04-P trig -> female-male wire -> female-male wire -> female-male wire -> 27f
+HC-SR04-P echo -> female-male wire -> female-male wire -> female-male wire -> 28f
+HC-SR04-P GND -> female-male wire -> female-male wire -> female-male wire -> 29f
+male-female wire from 26j to D13V
+male-female wire from 27j to D13S
+male-female wire from 28j to D14S
+male-female wire from 29j to D13G
+
+FC-37 smaller module -> female-male wire -> female-male wire -> female-female wire -> FC-37 rain pad
+
+*can use hot glue for stronger connections wherever needed -never on pins-
+
+========================================================================
+FILE: firmware\sensor_test\platformio.ini
+========================================================================
+[platformio]
+src_dir = .
+
+[env:esp32dev]
+platform = espressif32
+board = esp32dev
+framework = arduino
+monitor_speed = 115200
+
+lib_deps =
+    knolleary/PubSubClient@^2.8
+    bblanchon/ArduinoJson@^7.2.0
+    adafruit/DHT sensor library@^1.4.6
+    adafruit/Adafruit Unified Sensor@^1.1.14
+
+========================================================================
+FILE: firmware\sensor_test\sensor_test.ino
+========================================================================
+#include <Arduino.h>
+#include <DHT.h>
+
+// ============================================================================
+// Desa Slinga Flood EWS (Kelompok 5) — Stage 0B Dry Desk Hardware Test
+// Locked Pinout: NEVER use GPIO 12 (strapping pin)
+// ============================================================================
+
+// Toggle to 1 ONLY when running inside Wokwi simulator (buzzer uses tone())
+#define WOKWI_SIM 0
+
+// Locked GPIO Assignments (SPEC_MQTT_AND_PINOUT.md v3)
+constexpr uint8_t PIN_TRIG = 13;   // HC-SR04-P #1 TRIG (3.3V native)
+constexpr uint8_t PIN_ECHO = 14;   // HC-SR04-P #1 ECHO (3.3V native)
+constexpr uint8_t PIN_RAIN = 34;   // FC-37 A0 (ADC1 input-only)
+constexpr uint8_t PIN_DHT = 4;     // DHT22 AM2302 DATA
+constexpr uint8_t PIN_FLOAT = 25;  // Horizontal Float Switch (INPUT_PULLUP)
+constexpr uint8_t PIN_LED_G = 16;  // Green LED  (AMAN)
+constexpr uint8_t PIN_LED_Y = 17;  // Yellow LED (SIAGA)
+constexpr uint8_t PIN_LED_R = 18;  // Red LED    (BAHAYA)
+constexpr uint8_t PIN_BUZZER = 19; // Blue 3-Pin Active Buzzer (3.3V, LOW=ON)
+
+#define DHTTYPE DHT22
+DHT dht(PIN_DHT, DHTTYPE);
+
+char activeMode = '0';
+unsigned long lastPrintMs = 0;
+
+void buzzerSet(bool on)
+{
+#if WOKWI_SIM
+    if (on)
+        tone(PIN_BUZZER, 1200);
+    else
+        noTone(PIN_BUZZER);
+#else
+    // CRITICAL: Physical blue 3-pin active buzzer is LOW-LEVEL TRIGGER
+    digitalWrite(PIN_BUZZER, on ? LOW : HIGH);
+#endif
+}
+
+float readUltrasonicCm()
+{
+    digitalWrite(PIN_TRIG, LOW);
+    delayMicroseconds(2);
+    digitalWrite(PIN_TRIG, HIGH);
+    delayMicroseconds(10);
+    digitalWrite(PIN_TRIG, LOW);
+
+    unsigned long duration = pulseIn(PIN_ECHO, HIGH, 30000UL);
+    if (duration == 0)
+        return -1.0f;
+    return (duration * 0.0343f) / 2.0f;
+}
+
+void printMenu()
+{
+    Serial.println(F("\n=========================================="));
+    Serial.println(F(" SLINGA FLOOD EWS — DRY DESK HARDWARE TEST"));
+    Serial.println(F("=========================================="));
+    Serial.println(F(" [0] Live All-Sensor Dashboard (every 1s)"));
+    Serial.println(F(" [1] Test HC-SR04-P Ultrasonic (GPIO 13/14)"));
+    Serial.println(F(" [2] Test FC-37 Rain Sensor    (GPIO 34)"));
+    Serial.println(F(" [3] Test DHT22 Humidity/Temp  (GPIO 4)"));
+    Serial.println(F(" [4] Test Float Switch State   (GPIO 25)"));
+    Serial.println(F(" [5] Test LEDs Sequence        (GPIO 16/17/18)"));
+    Serial.println(F(" [6] Test Low-Level Buzzer     (GPIO 19, 3.3V)"));
+    Serial.println(F(" [m] Show Menu"));
+    Serial.println(F("=========================================="));
+}
+
+void runLedSequence()
+{
+    Serial.println(F("[LED TEST] Green -> Yellow -> Red -> All OFF"));
+    digitalWrite(PIN_LED_G, HIGH);
+    delay(600);
+    digitalWrite(PIN_LED_G, LOW);
+    digitalWrite(PIN_LED_Y, HIGH);
+    delay(600);
+    digitalWrite(PIN_LED_Y, LOW);
+    digitalWrite(PIN_LED_R, HIGH);
+    delay(600);
+    digitalWrite(PIN_LED_R, LOW);
+    Serial.println(F("[LED TEST] Done."));
+}
+
+void runBuzzerTest()
+{
+    Serial.println(F("[BUZZER TEST] Beeping 2x (LOW = ON, HIGH = OFF)..."));
+    for (int i = 0; i < 2; i++)
+    {
+        buzzerSet(true);
+        delay(250);
+        buzzerSet(false);
+        delay(250);
+    }
+    Serial.println(F("[BUZZER TEST] Done. Confirm buzzer is 100% SILENT now (verify VCC is on 3.3V, NOT 5V)."));
+}
+
+void setup()
+{
+    Serial.begin(115200);
+    delay(500);
+
+    // Set buzzer HIGH BEFORE pinMode OUTPUT to prevent a boot-up chirp
+    digitalWrite(PIN_BUZZER, HIGH);
+    pinMode(PIN_BUZZER, OUTPUT);
+    buzzerSet(false);
+
+    pinMode(PIN_TRIG, OUTPUT);
+    pinMode(PIN_ECHO, INPUT);
+    pinMode(PIN_RAIN, INPUT);
+    pinMode(PIN_FLOAT, INPUT_PULLUP);
+
+    pinMode(PIN_LED_G, OUTPUT);
+    pinMode(PIN_LED_Y, OUTPUT);
+    pinMode(PIN_LED_R, OUTPUT);
+    digitalWrite(PIN_LED_G, LOW);
+    digitalWrite(PIN_LED_Y, LOW);
+    digitalWrite(PIN_LED_R, LOW);
+
+    dht.begin();
+    printMenu();
+}
+
+void loop()
+{
+    if (Serial.available())
+    {
+        char c = Serial.read();
+        if (c == '\n' || c == '\r')
+            return;
+
+        if (c == 'm' || c == 'M')
+        {
+            printMenu();
+            return;
+        }
+        else if (c == '5')
+        {
+            runLedSequence();
+            return;
+        }
+        else if (c == '6')
+        {
+            runBuzzerTest();
+            return;
+        }
+        else if (c >= '0' && c <= '4')
+        {
+            activeMode = c;
+            Serial.printf("\n>>> Switched to Mode [%c]\n", activeMode);
+        }
+    }
+
+    unsigned long now = millis();
+    if (now - lastPrintMs < 1000UL)
+        return;
+    lastPrintMs = now;
+
+    if (activeMode == '0')
+    {
+        float dist = readUltrasonicCm();
+        int rainRaw = analogRead(PIN_RAIN);
+        float hum = dht.readHumidity();
+        float temp = dht.readTemperature();
+        int floatRaw = digitalRead(PIN_FLOAT);
+
+        Serial.printf("DIST: %6.2f cm | RAIN_ADC: %4d | HUM: %5.1f%% | TEMP: %4.1fC | FLOAT_PIN: %s\n",
+                      dist, rainRaw, isnan(hum) ? -1.0f : hum, isnan(temp) ? -1.0f : temp,
+                      floatRaw == LOW ? "LOW (CLOSED)" : "HIGH (OPEN)");
+    }
+    else if (activeMode == '1')
+    {
+        float dist = readUltrasonicCm();
+        Serial.printf("[HC-SR04-P] Distance = %.2f cm (move hand 5-25 cm above sensor)\n", dist);
+    }
+    else if (activeMode == '2')
+    {
+        int rainRaw = analogRead(PIN_RAIN);
+        Serial.printf("[FC-37] Raw ADC = %d / 4095 (dry ~3800-4095, wet drops lower)\n", rainRaw);
+    }
+    else if (activeMode == '3')
+    {
+        float hum = dht.readHumidity();
+        float temp = dht.readTemperature();
+        if (isnan(hum) || isnan(temp))
+        {
+            Serial.println(F("[DHT22] NaN — check 3.3V, GND, and DATA on GPIO 4"));
+        }
+        else
+        {
+            Serial.printf("[DHT22] Humidity = %.1f%% | Temp = %.1f C\n", hum, temp);
+        }
+    }
+    else if (activeMode == '4')
+    {
+        int floatRaw = digitalRead(PIN_FLOAT);
+        Serial.printf("[FLOAT] GPIO 25 = %s -> Lift float arm UP and note whether it reads LOW or HIGH for FLOAT_TRIGGER_STATE\n",
+                      floatRaw == LOW ? "LOW" : "HIGH");
+    }
+}
+
+========================================================================
+FILE: firmware\main_mqtt\platformio.ini
+========================================================================
+[platformio]
+src_dir = .
+
+[env:esp32dev]
+platform = espressif32
+board = esp32dev
+framework = arduino
+monitor_speed = 115200
+
+lib_deps =
+    knolleary/PubSubClient@^2.8
+    bblanchon/ArduinoJson@^7.2.0
+    adafruit/DHT sensor library@^1.4.6
+    adafruit/Adafruit Unified Sensor@^1.1.14
+
+========================================================================
+FILE: firmware\main_mqtt\main_mqtt.ino
+========================================================================
+#include <Arduino.h>
+#include <WiFi.h>
+#include <PubSubClient.h>
+#include <ArduinoJson.h>
+#include <DHT.h>
+
+// ============================================================================
+// Desa Slinga Predictive Flood EWS — Production Firmware (v3 Locked)
+// Kelompok 5 — Informatika, FST, UIN Prof. K.H. Saifuddin Zuhri Purwokerto
+// ============================================================================
+
+// --------------------- 1. ONE-LINE MODE TOGGLES -----------------------------
+#define WOKWI_SIM 1 // 1 = Wokwi simulator (Wokwi-GUEST + piezo tone)
+                    // 0 = Real hardware   (Real Wi-Fi + 3.3V LOW-trigger buzzer)
+
+#define USE_LOCAL_BROKER 0 // 0 = Public HiveMQ (broker.hivemq.com)
+                           // 1 = Local Mosquitto on Role 6's laptop (2.4 GHz hotspot)
+
+// --------------------- 2. NETWORK & MQTT CONFIG -----------------------------
+#if WOKWI_SIM
+const char *WIFI_SSID = "Wokwi-GUEST";
+const char *WIFI_PASS = "";
+#else
+const char *WIFI_SSID = "YOUR_2_4GHZ_WIFI_SSID";
+const char *WIFI_PASS = "YOUR_WIFI_PASSWORD";
+#endif
+
+#if USE_LOCAL_BROKER
+const char *MQTT_BROKER = "192.168.43.100"; // Update to Role 6's laptop IP on hotspot
+#else
+const char *MQTT_BROKER = "broker.hivemq.com";
+#endif
+constexpr uint16_t MQTT_PORT = 1883;
+
+// Locked Team Topic Prefix (SPEC_MQTT_AND_PINOUT.md)
+const char *TOPIC_STATUS = "slinga_k5_244/flood/status";
+const char *TOPIC_TELEMETRY = "slinga_k5_244/flood/telemetry";
+const char *TOPIC_RISK = "slinga_k5_244/flood/risk";
+
+// --------------------- 3. LOCKED GPIO PINOUT (NO GPIO 12!) ------------------
+constexpr uint8_t PIN_TRIG = 13;   // HC-SR04-P #1 TRIG (3.3V)
+constexpr uint8_t PIN_ECHO = 14;   // HC-SR04-P #1 ECHO (3.3V)
+constexpr uint8_t PIN_RAIN = 34;   // FC-37 Rain Sensor A0 (ADC1)
+constexpr uint8_t PIN_DHT = 4;     // DHT22 DATA
+constexpr uint8_t PIN_FLOAT = 25;  // Horizontal Float Switch (INPUT_PULLUP)
+constexpr uint8_t PIN_LED_G = 16;  // Green LED  (LOW / AMAN)
+constexpr uint8_t PIN_LED_Y = 17;  // Yellow LED (MEDIUM / SIAGA)
+constexpr uint8_t PIN_LED_R = 18;  // Red LED    (HIGH / BAHAYA)
+constexpr uint8_t PIN_BUZZER = 19; // Blue 3-Pin Active Buzzer (3.3V, LOW=ON)
+
+// Match physical float switch orientation verified in sensor_test.ino Mode [4]
+#define FLOAT_TRIGGER_STATE LOW
+
+// --------------------- 4. TANK & TIMING CALIBRATION -------------------------
+// Measure exact distance from HC-SR04-P transducer face to empty tank floor on Day 1
+constexpr float TANK_HEIGHT_CM = 21.8f; // Expected ~21.5-22.0 cm
+constexpr unsigned long LOOP_INTERVAL_MS = 2000UL;
+constexpr unsigned long RISK_TIMEOUT_MS = 6000UL; // Switch to Edge Mode if risk silent > 6s
+constexpr unsigned long RECONNECT_MS = 5000UL;
+
+// --------------------- 5. UNSCALED LINEAR REGRESSION WEIGHTS ----------------
+// === PASTE DAY 1 COLAB UNSCALED WEIGHTS HERE (from model_weights.json) ===
+// Phase 0 placeholder = pure linear extrapolation: h(t) + 3 * rise_speed_10s
+constexpr float B0_INTERCEPT = 0.0f;
+constexpr float B1_WATER_LVL = 1.0f;
+constexpr float B2_RISE_SPEED = 3.0f;
+constexpr float B3_RAIN_VAL = 0.0f;
+
+// Set to 1 ONLY if Day 1 Colab ablation proves humidity improves LOGO MAE
+#define USE_HUMIDITY_FEATURE 0
+constexpr float B4_HUMIDITY = 0.0f;
+
+// --------------------- 6. AUTHORITATIVE RISK THRESHOLDS ---------------------
+constexpr float THRESH_MEDIUM_CM = 10.0f;
+constexpr float THRESH_HIGH_CM = 15.0f;
+constexpr float THRESH_HIGH_CLEAR_CM = 13.5f; // Hysteresis to prevent flicker
+constexpr uint8_t CONFIRM_READINGS = 2;       // 2 consecutive readings = 4 seconds
+
+enum RiskLevel : uint8_t
+{
+    RISK_LOW = 0,
+    RISK_MEDIUM = 1,
+    RISK_HIGH = 2
+};
+
+// --------------------- 7. GLOBAL OBJECTS & STATE ----------------------------
+#define DHTTYPE DHT22
+DHT dht(PIN_DHT, DHTTYPE);
+WiFiClient wifiClient;
+PubSubClient mqtt(wifiClient);
+
+// 6-entry ring buffer for exact 10-second rise speed at 2s sampling:
+// index 0 = t-10s ... index 5 = t
+constexpr uint8_t RING_SIZE = 6;
+float levelRing[RING_SIZE];
+bool ringInitialized = false;
+
+float lastValidWaterLevel = 0.0f;
+float lastValidHumidity = 75.0f; // Locked fallback when DHT22 returns NaN
+
+// Edge state machine variables
+RiskLevel edgeRiskState = RISK_LOW;
+uint8_t highConfirmCount = 0;
+uint8_t clearConfirmCount = 0;
+
+// Remote Python ML state & staleness tracking
+RiskLevel remoteRiskState = RISK_LOW;
+bool hasReceivedRemoteRisk = false;
+unsigned long lastRiskRxMs = 0;
+unsigned long lastLoopMs = 0;
+unsigned long lastReconnectMs = 0;
+
+// --------------------- 8. HELPER FUNCTIONS ----------------------------------
+const char *riskToStr(RiskLevel r)
+{
+    switch (r)
+    {
+    case RISK_HIGH:
+        return "HIGH";
+    case RISK_MEDIUM:
+        return "MEDIUM";
+    default:
+        return "LOW";
+    }
+}
+
+float round1(float v)
+{
+    return roundf(v * 10.0f) / 10.0f;
+}
+
+void buzzerSet(bool on)
+{
+#if WOKWI_SIM
+    static bool toneActive = false;
+    if (on && !toneActive)
+    {
+        tone(PIN_BUZZER, 1200);
+        toneActive = true;
+    }
+    else if (!on && toneActive)
+    {
+        noTone(PIN_BUZZER);
+        toneActive = false;
+    }
+#else
+    // Physical blue 3-pin active buzzer wired to 3.3V: LOW = ON, HIGH = OFF
+    digitalWrite(PIN_BUZZER, on ? LOW : HIGH);
+#endif
+}
+
+void updateActuators(RiskLevel activeRisk)
+{
+    digitalWrite(PIN_LED_G, activeRisk == RISK_LOW ? HIGH : LOW);
+    digitalWrite(PIN_LED_Y, activeRisk == RISK_MEDIUM ? HIGH : LOW);
+    digitalWrite(PIN_LED_R, activeRisk == RISK_HIGH ? HIGH : LOW);
+    buzzerSet(activeRisk == RISK_HIGH);
+}
+
+// Single ultrasonic ping (cm), returns -1.0f on timeout/out-of-range
+float singlePingCm()
+{
+    digitalWrite(PIN_TRIG, LOW);
+    delayMicroseconds(2);
+    digitalWrite(PIN_TRIG, HIGH);
+    delayMicroseconds(10);
+    digitalWrite(PIN_TRIG, LOW);
+
+    unsigned long duration = pulseIn(PIN_ECHO, HIGH, 30000UL);
+    if (duration == 0)
+        return -1.0f;
+    float cm = (duration * 0.0343f) / 2.0f;
+    if (cm < 2.0f || cm > 400.0f)
+        return -1.0f;
+    return cm;
+}
+
+// 5-ping within-cycle burst median (40 ms spacing, ~200 ms total, zero cross-cycle lag)
+float readWaterLevelBurstMedian()
+{
+    constexpr uint8_t BURST_N = 5;
+    float samples[BURST_N];
+    uint8_t validCount = 0;
+
+    for (uint8_t i = 0; i < BURST_N; i++)
+    {
+        float cm = singlePingCm();
+        if (cm > 0.0f)
+        {
+            samples[validCount++] = cm;
+        }
+        if (i < BURST_N - 1)
+            delay(40);
+    }
+
+    if (validCount == 0)
+    {
+        // Hold last valid water level if all 5 pings fail
+        return lastValidWaterLevel;
+    }
+
+    // Insertion sort on valid samples (max 5 elements)
+    for (uint8_t i = 1; i < validCount; i++)
+    {
+        float key = samples[i];
+        int8_t j = i - 1;
+        while (j >= 0 && samples[j] > key)
+        {
+            samples[j + 1] = samples[j];
+            j--;
+        }
+        samples[j + 1] = key;
+    }
+
+    float medianDistCm = samples[validCount / 2];
+    float waterLevel = TANK_HEIGHT_CM - medianDistCm;
+    if (waterLevel < 0.0f)
+        waterLevel = 0.0f;
+    if (waterLevel > TANK_HEIGHT_CM)
+        waterLevel = TANK_HEIGHT_CM;
+
+    lastValidWaterLevel = waterLevel;
+    return waterLevel;
+}
+
+// Shift 6-entry ring buffer and return exact 10s rise_speed = h(t) - h(t - 10s)
+float updateRingAndRiseSpeed(float currentLevel)
+{
+    if (!ringInitialized)
+    {
+        for (uint8_t i = 0; i < RING_SIZE; i++)
+        {
+            levelRing[i] = currentLevel;
+        }
+        ringInitialized = true;
+        return 0.0f;
+    }
+
+    for (uint8_t i = 0; i < RING_SIZE - 1; i++)
+    {
+        levelRing[i] = levelRing[i + 1];
+    }
+    levelRing[RING_SIZE - 1] = currentLevel;
+
+    return levelRing[RING_SIZE - 1] - levelRing[0];
+}
+
+int readRainSensorAveraged()
+{
+    long sum = 0;
+    for (uint8_t i = 0; i < 4; i++)
+    {
+        sum += analogRead(PIN_RAIN);
+        delay(2);
+    }
+    return static_cast<int>(sum / 4);
+}
+
+float readHumiditySafe()
+{
+    float h = dht.readHumidity();
+    if (!isnan(h) && h >= 0.0f && h <= 100.0f)
+    {
+        lastValidHumidity = h;
+    }
+    return lastValidHumidity;
+}
+
+// Authoritative Risk State Machine (2-reading confirmation + hysteresis + 0s float override)
+RiskLevel updateEdgeRiskState(float pred30s, uint8_t floatAlert)
+{
+    if (floatAlert == 1)
+    {
+        edgeRiskState = RISK_HIGH;
+        highConfirmCount = CONFIRM_READINGS;
+        clearConfirmCount = 0;
+        return edgeRiskState;
+    }
+
+    if (edgeRiskState == RISK_HIGH)
+    {
+        if (pred30s < THRESH_HIGH_CLEAR_CM)
+        {
+            clearConfirmCount++;
+            if (clearConfirmCount >= CONFIRM_READINGS)
+            {
+                edgeRiskState = (pred30s < THRESH_MEDIUM_CM) ? RISK_LOW : RISK_MEDIUM;
+                clearConfirmCount = 0;
+                highConfirmCount = 0;
+            }
+        }
+        else
+        {
+            clearConfirmCount = 0;
+        }
+    }
+    else
+    {
+        if (pred30s >= THRESH_HIGH_CM)
+        {
+            highConfirmCount++;
+            if (highConfirmCount >= CONFIRM_READINGS)
+            {
+                edgeRiskState = RISK_HIGH;
+                highConfirmCount = 0;
+            }
+            else
+            {
+                // Pending 2nd confirmation reading: stay at least MEDIUM
+                edgeRiskState = RISK_MEDIUM;
+            }
+        }
+        else
+        {
+            highConfirmCount = 0;
+            edgeRiskState = (pred30s < THRESH_MEDIUM_CM) ? RISK_LOW : RISK_MEDIUM;
+        }
+    }
+
+    return edgeRiskState;
+}
+
+// --------------------- 9. MQTT CALLBACK & RECONNECT -------------------------
+void onMqttMessage(char *topic, byte *payload, unsigned int length)
+{
+    if (strcmp(topic, TOPIC_RISK) != 0)
+        return;
+
+    JsonDocument doc;
+    DeserializationError err = deserializeJson(doc, payload, length);
+    if (err)
+    {
+        Serial.printf("[MQTT] JSON parse error on risk topic: %s\n", err.c_str());
+        return;
+    }
+
+    const char *riskStr = doc["risk"] | "";
+    if (strcmp(riskStr, "HIGH") == 0)
+    {
+        remoteRiskState = RISK_HIGH;
+    }
+    else if (strcmp(riskStr, "MEDIUM") == 0)
+    {
+        remoteRiskState = RISK_MEDIUM;
+    }
+    else if (strcmp(riskStr, "LOW") == 0)
+    {
+        remoteRiskState = RISK_LOW;
+    }
+    else
+    {
+        return;
+    }
+
+    hasReceivedRemoteRisk = true;
+    lastRiskRxMs = millis();
+}
+
+void maintainConnectivityNonBlocking()
+{
+    unsigned long now = millis();
+    if (WiFi.status() == WL_CONNECTED && mqtt.connected())
+        return;
+    if (now - lastReconnectMs < RECONNECT_MS)
+        return;
+    lastReconnectMs = now;
+
+    if (WiFi.status() != WL_CONNECTED)
+    {
+        Serial.printf("[WIFI] Reconnecting to %s...\n", WIFI_SSID);
+#if WOKWI_SIM
+        WiFi.begin(WIFI_SSID, WIFI_PASS, 6);
+#else
+        WiFi.begin(WIFI_SSID, WIFI_PASS);
+#endif
+        return; // Non-blocking: let sensor loop continue while Wi-Fi associates
+    }
+
+    // Wi-Fi is connected -> attempt MQTT connect with 5s keep-alive + retained LWT
+    String clientId = "slinga_k5_esp32_" + String((uint32_t)ESP.getEfuseMac(), HEX);
+    Serial.printf("[MQTT] Connecting to %s:%u as %s...\n", MQTT_BROKER, MQTT_PORT, clientId.c_str());
+
+    bool ok = mqtt.connect(
+        clientId.c_str(),
+        nullptr, nullptr,
+        TOPIC_STATUS,
+        1,        // LWT QoS
+        true,     // LWT Retain = true
+        "offline" // LWT Payload
+    );
+
+    if (ok)
+    {
+        Serial.println(F("[MQTT] Connected! Publishing retained 'online' & subscribing to risk."));
+        mqtt.publish(TOPIC_STATUS, "online", true);
+        mqtt.subscribe(TOPIC_RISK);
+    }
+    else
+    {
+        Serial.printf("[MQTT] Failed (rc=%d). Running Edge Autonomous Mode.\n", mqtt.state());
+    }
+}
+
+// --------------------- 10. SETUP & MAIN 2s LOOP -----------------------------
+void setup()
+{
+#if WOKWI_SIM
+    mqtt.setKeepAlive(15); // Wokwi runs slower than real-time wall clock
+#else
+    mqtt.setKeepAlive(5); // Locked v3 requirement on real ESP32 hardware
+#endif
+
+    Serial.begin(115200);
+    delay(300);
+
+    // Prevent buzzer boot chirp (LOW = ON on real hardware)
+    digitalWrite(PIN_BUZZER, HIGH);
+    pinMode(PIN_BUZZER, OUTPUT);
+    buzzerSet(false);
+
+    pinMode(PIN_TRIG, OUTPUT);
+    pinMode(PIN_ECHO, INPUT);
+    pinMode(PIN_RAIN, INPUT);
+    pinMode(PIN_FLOAT, INPUT_PULLUP);
+
+    pinMode(PIN_LED_G, OUTPUT);
+    pinMode(PIN_LED_Y, OUTPUT);
+    pinMode(PIN_LED_R, OUTPUT);
+    updateActuators(RISK_LOW);
+
+    dht.begin();
+
+    WiFi.mode(WIFI_STA);
+#if WOKWI_SIM
+    WiFi.begin(WIFI_SSID, WIFI_PASS, 6);
+#else
+    WiFi.begin(WIFI_SSID, WIFI_PASS);
+#endif
+
+    mqtt.setServer(MQTT_BROKER, MQTT_PORT);
+    mqtt.setCallback(onMqttMessage);
+    mqtt.setKeepAlive(5);    // Locked v3 requirement: 5s keep-alive for fast LWT
+    mqtt.setBufferSize(512); // Safe headroom for JSON payloads
+
+    Serial.println(F("=== Desa Slinga Flood EWS (v3) Booted ==="));
+}
+
+void loop()
+{
+    maintainConnectivityNonBlocking();
+    if (mqtt.connected())
+    {
+        mqtt.loop();
+    }
+
+    unsigned long now = millis();
+    if (now - lastLoopMs < LOOP_INTERVAL_MS)
+        return;
+    lastLoopMs = now;
+
+    // 1. Acquire sensors (5-ping burst median + 10s ring buffer + rain + DHT22 + float)
+    float waterLevel = readWaterLevelBurstMedian();
+    float riseSpeed = updateRingAndRiseSpeed(waterLevel);
+    int rainValue = readRainSensorAveraged();
+    float humidity = readHumiditySafe();
+    uint8_t floatAlert = (digitalRead(PIN_FLOAT) == FLOAT_TRIGGER_STATE) ? 1 : 0;
+
+    // 2. Compute unscaled onboard linear regression prediction (t + 30s)
+    float edgePred30s = B0_INTERCEPT + (B1_WATER_LVL * waterLevel) + (B2_RISE_SPEED * riseSpeed) + (B3_RAIN_VAL * static_cast<float>(rainValue));
+#if USE_HUMIDITY_FEATURE
+    edgePred30s += (B4_HUMIDITY * humidity);
+#endif
+    if (edgePred30s < 0.0f)
+        edgePred30s = 0.0f;
+
+    // 3. Apply authoritative risk state machine on edge prediction
+    RiskLevel edgeRisk = updateEdgeRiskState(edgePred30s, floatAlert);
+
+    // 4. Determine active control source (> 6000 ms risk silence -> Edge Autonomous Mode)
+    bool riskTimedOut = (!hasReceivedRemoteRisk) || ((now - lastRiskRxMs) > RISK_TIMEOUT_MS);
+    bool edgeMode = (!mqtt.connected()) || riskTimedOut;
+
+    RiskLevel activeRisk = edgeMode ? edgeRisk : remoteRiskState;
+    if (floatAlert == 1)
+    {
+        activeRisk = RISK_HIGH; // Hardware failsafe always overrides immediately (0s delay)
+    }
+    updateActuators(activeRisk);
+
+    // 5. Serialize and publish locked telemetry JSON
+    JsonDocument doc;
+    doc["water_level_now"] = round1(waterLevel);
+    doc["rise_speed"] = round1(riseSpeed);
+    doc["rain_value"] = rainValue;
+    doc["humidity"] = round1(humidity);
+    doc["float_alert"] = floatAlert;
+    doc["edge_pred_30s"] = round1(edgePred30s);
+    doc["edge_risk"] = riskToStr(edgeRisk);
+
+    char payload[256];
+    serializeJson(doc, payload, sizeof(payload));
+
+    if (mqtt.connected())
+    {
+        mqtt.publish(TOPIC_TELEMETRY, payload, false);
+    }
+
+    Serial.printf("[%s] %s | active=%s\n",
+                  edgeMode ? "EDGE_MODE" : "REMOTE_ML",
+                  payload,
+                  riskToStr(activeRisk));
+}
+
+========================================================================
+FILE: ml_backend\fake_esp32.py
+========================================================================
+"""
+Desa Slinga Flood EWS (Kelompok 5) — Phase 0 Simulated ESP32 Publisher
+Matches SPEC_MQTT_AND_PINOUT.md (v3 Locked) 1:1 for Track B testing.
+"""
+
+import argparse
+import json
+import math
+import random
+import threading
+import time
+from collections import deque
+
+import paho.mqtt.client as mqtt
+
+TOPIC_STATUS = "slinga_k5_244/flood/status"
+TOPIC_TELEMETRY = "slinga_k5_244/flood/telemetry"
+
+THRESH_MEDIUM = 10.0
+THRESH_HIGH = 15.0
+THRESH_CLEAR = 13.5
+CONFIRM_READINGS = 2
+
+
+class AuthoritativeRiskMachine:
+    """Identical state machine to main_mqtt.ino and ml_predictor.py."""
+
+    def __init__(self):
+        self.state = "LOW"
+        self.high_count = 0
+        self.clear_count = 0
+
+    def update(self, pred_30s: float, float_alert: int) -> str:
+        if float_alert == 1:
+            self.state = "HIGH"
+            self.high_count = CONFIRM_READINGS
+            self.clear_count = 0
+            return self.state
+
+        if self.state == "HIGH":
+            if pred_30s < THRESH_CLEAR:
+                self.clear_count += 1
+                if self.clear_count >= CONFIRM_READINGS:
+                    self.state = "LOW" if pred_30s < THRESH_MEDIUM else "MEDIUM"
+                    self.clear_count = 0
+                    self.high_count = 0
+            else:
+                self.clear_count = 0
+        else:
+            if pred_30s >= THRESH_HIGH:
+                self.high_count += 1
+                if self.high_count >= CONFIRM_READINGS:
+                    self.state = "HIGH"
+                    self.high_count = 0
+                else:
+                    self.state = "MEDIUM"
+            else:
+                self.high_count = 0
+                self.state = "LOW" if pred_30s < THRESH_MEDIUM else "MEDIUM"
+        return self.state
+
+
+def next_sample(scenario: str, tick: int) -> tuple[float, int, float, int]:
+    """Returns (water_level_now, rain_value, humidity, float_alert)."""
+    t = tick * 2
+    noise = random.uniform(-0.15, 0.15)
+
+    if scenario == "drizzle":
+        level = max(1.5, min(6.5, 3.0 + 1.5 * math.sin(t / 25.0) + noise))
+        rain = random.randint(2600, 3200)
+        return round(level, 1), rain, round(78.0 + noise, 1), 0
+
+    if scenario == "stable_high":
+        level = max(10.8, min(12.2, 11.5 + noise))
+        rain = random.randint(3600, 4050)
+        return round(level, 1), rain, round(80.0 + noise, 1), 0
+
+    if scenario == "float_override":
+        level = round(4.0 + noise, 1)
+        float_alert = 1 if 12 <= (t % 30) < 22 else 0
+        return level, 3900, 77.0, float_alert
+
+    if scenario == "surge":
+        phase = t % 80
+        if phase <= 52:
+            level = 3.0 + (14.0 * phase / 52.0) + noise
+            rain = random.randint(900, 1500)
+        else:
+            level = 17.0 - (14.0 * (phase - 52) / 28.0) + noise
+            rain = random.randint(3200, 3900)
+        level = max(0.0, min(21.8, level))
+        float_alert = 1 if level >= 15.5 else 0
+        return round(level, 1), rain, round(84.0 + noise, 1), float_alert
+
+    phase = t % 120
+    if phase < 24:
+        level = 3.5 + noise
+        rain = random.randint(3700, 4050)
+    elif phase < 54:
+        level = 11.4 + noise
+        rain = random.randint(3200, 3700)
+    elif phase < 96:
+        progress = (phase - 54) / 42.0
+        level = 4.0 + 13.5 * progress + noise
+        rain = random.randint(850, 1400)
+    else:
+        progress = (phase - 96) / 24.0
+        level = 17.5 - 14.0 * progress + noise
+        rain = random.randint(3300, 3900)
+
+    level = max(0.0, min(21.8, level))
+    float_alert = 1 if level >= 15.5 else 0
+    return round(level, 1), rain, round(83.5 + noise, 1), float_alert
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Simulated ESP32 MQTT publisher (v3)")
+    parser.add_argument("--broker", default="broker.hivemq.com", help="MQTT broker host")
+    parser.add_argument("--port", type=int, default=1883, help="MQTT broker port")
+    parser.add_argument("--keepalive", type=int, default=15, help="MQTT keep-alive seconds")
+    parser.add_argument(
+        "--scenario",
+        choices=["demo_loop", "surge", "stable_high", "drizzle", "float_override"],
+        default="demo_loop",
+    )
+    args = parser.parse_args()
+
+    connected_evt = threading.Event()
+
+    client = mqtt.Client(
+        mqtt.CallbackAPIVersion.VERSION2,
+        client_id=f"slinga_k5_fake_esp32_{random.randint(1000, 9999)}",
+    )
+    client.will_set(TOPIC_STATUS, payload="offline", qos=1, retain=True)
+
+    def on_connect(c, userdata, flags, reason_code, properties):
+        if reason_code == 0:
+            print(f"[FAKE_ESP32] Connected to {args.broker}:{args.port} (scenario={args.scenario})")
+            c.publish(TOPIC_STATUS, payload="online", qos=1, retain=True)
+            connected_evt.set()
+        else:
+            print(f"[FAKE_ESP32] Connection failed: {reason_code}")
+
+    def on_disconnect(c, userdata, disconnect_flags, reason_code, properties):
+        connected_evt.clear()
+        print(f"[FAKE_ESP32] Disconnected (reason={reason_code})")
+
+    client.on_connect = on_connect
+    client.on_disconnect = on_disconnect
+
+    print(f"[FAKE_ESP32] Connecting to {args.broker}:{args.port}...")
+    client.connect(args.broker, args.port, keepalive=args.keepalive)
+    client.loop_start()
+
+    if not connected_evt.wait(timeout=10.0):
+        print("[FAKE_ESP32] Timed out waiting for CONNACK. Check internet/firewall on port 1883.")
+        client.loop_stop()
+        client.disconnect()
+        return
+
+    ring = deque(maxlen=6)
+    risk_machine = AuthoritativeRiskMachine()
+    tick = 0
+
+    try:
+        while True:
+            water_level, rain_val, humidity, float_alert = next_sample(args.scenario, tick)
+            if not ring:
+                for _ in range(6):
+                    ring.append(water_level)
+            else:
+                ring.append(water_level)
+
+            rise_speed = round(ring[-1] - ring[0], 1)
+            edge_pred = round(max(0.0, water_level + 3.0 * rise_speed), 1)
+            edge_risk = risk_machine.update(edge_pred, float_alert)
+
+            payload = {
+                "water_level_now": water_level,
+                "rise_speed": rise_speed,
+                "rain_value": rain_val,
+                "humidity": humidity,
+                "float_alert": float_alert,
+                "edge_pred_30s": edge_pred,
+                "edge_risk": edge_risk,
+            }
+            msg = json.dumps(payload)
+            info = client.publish(TOPIC_TELEMETRY, payload=msg, qos=0, retain=False)
+            if info.rc == mqtt.MQTT_ERR_SUCCESS:
+                print(f"[TX t={tick*2:3d}s] {msg}")
+            else:
+                print(f"[WARN t={tick*2:3d}s] Publish skipped (rc={info.rc})")
+
+            tick += 1
+            time.sleep(2.0)
+    except KeyboardInterrupt:
+        print("\n[FAKE_ESP32] Stopping cleanly (publishing retained 'offline')...")
+        client.publish(TOPIC_STATUS, payload="offline", qos=1, retain=True)
+        time.sleep(0.3)
+    finally:
+        client.loop_stop()
+        client.disconnect()
+
+
+if __name__ == "__main__":
+    main()
+
+========================================================================
+FILE: ml_backend\csv_logger.py
+========================================================================
+"""
+Desa Slinga Flood EWS (Kelompok 5) — Live MQTT CSV Logger (v3 Locked)
+Records telemetry + risk timestamps + cycle_id + hardware-fault notes.
+
+Interactive commands while running:
+  cycle <id> <scenario>   e.g. cycle 5 heavy_surge
+  note <text>             Log hardware fault note (locked drop policy)
+  pause / resume          Pause or resume writing rows
+  status                  Print current cycle & row count
+  quit                    Close CSV cleanly
+"""
+
+import argparse
+import csv
+import json
+import os
+import random
+import threading
+import time
+from datetime import datetime, timezone
+
+import paho.mqtt.client as mqtt
+
+TOPIC_TELEMETRY = "slinga_k5_244/flood/telemetry"
+TOPIC_RISK = "slinga_k5_244/flood/risk"
+TOPIC_STATUS = "slinga_k5_244/flood/status"
+
+CSV_COLUMNS = [
+    "timestamp_iso",
+    "timestamp_epoch",
+    "event_type",
+    "cycle_id",
+    "scenario",
+    "water_level_now",
+    "rise_speed",
+    "rain_value",
+    "humidity",
+    "float_alert",
+    "edge_pred_30s",
+    "edge_risk",
+    "pred_30s",
+    "risk",
+    "label",
+    "dt_risk",
+    "source",
+    "device_status",
+    "notes",
+]
+
+
+def main():
+    parser = argparse.ArgumentParser(description="MQTT CSV Logger for Day 1 dataset & Day 2 verification")
+    parser.add_argument("--broker", default="broker.hivemq.com", help="MQTT broker host")
+    parser.add_argument("--port", type=int, default=1883, help="MQTT broker port")
+    parser.add_argument("--out", default="slinga_log.csv", help="Output CSV path")
+    parser.add_argument("--cycle", type=int, default=1, help="Initial cycle_id")
+    parser.add_argument("--scenario", default="test", help="Initial scenario tag")
+    args = parser.parse_args()
+
+    state_lock = threading.Lock()
+    state = {
+        "cycle_id": args.cycle,
+        "scenario": args.scenario,
+        "paused": False,
+        "pending_note": "",
+        "rows_written": 0,
+        "device_status": "unknown",
+    }
+
+    file_exists = os.path.isfile(args.out) and os.path.getsize(args.out) > 0
+    csv_file = open(args.out, mode="a", newline="", encoding="utf-8")
+    writer = csv.DictWriter(csv_file, fieldnames=CSV_COLUMNS)
+    if not file_exists:
+        writer.writeheader()
+        csv_file.flush()
+
+    def write_row(event_type: str, data: dict):
+        with state_lock:
+            if state["paused"]:
+                return
+            now_epoch = time.time()
+            now_iso = datetime.now(timezone.utc).astimezone().isoformat(timespec="milliseconds")
+            row = {col: "" for col in CSV_COLUMNS}
+            row.update(
+                {
+                    "timestamp_iso": now_iso,
+                    "timestamp_epoch": f"{now_epoch:.3f}",
+                    "event_type": event_type,
+                    "cycle_id": state["cycle_id"],
+                    "scenario": state["scenario"],
+                    "device_status": state["device_status"],
+                    "notes": state["pending_note"],
+                }
+            )
+            state["pending_note"] = ""
+
+            for key in data:
+                if key in row:
+                    row[key] = data[key]
+
+            writer.writerow(row)
+            csv_file.flush()
+            state["rows_written"] += 1
+
+    def on_connect(client, userdata, flags, reason_code, properties):
+        if reason_code == 0:
+            print(f"[LOGGER] Connected to {args.broker}:{args.port} -> writing to {args.out}")
+            client.subscribe([(TOPIC_TELEMETRY, 0), (TOPIC_RISK, 0), (TOPIC_STATUS, 0)])
+        else:
+            print(f"[LOGGER] Connect error: {reason_code}")
+
+    def on_message(client, userdata, msg):
+        topic = msg.topic
+        raw = msg.payload.decode("utf-8", errors="replace").strip()
+
+        if topic == TOPIC_STATUS:
+            with state_lock:
+                state["device_status"] = raw
+            write_row("status", {})
+            print(f"[STATUS] device={raw}")
+            return
+
+        try:
+            data = json.loads(raw)
+        except json.JSONDecodeError:
+            print(f"[LOGGER] Invalid JSON on {topic}: {raw}")
+            return
+
+        if topic == TOPIC_TELEMETRY:
+            write_row("telemetry", data)
+            print(
+                f"[TEL c={state['cycle_id']} {state['scenario']}] "
+                f"h={data.get('water_level_now')}cm rise={data.get('rise_speed')} "
+                f"rain={data.get('rain_value')} float={data.get('float_alert')} "
+                f"edge={data.get('edge_pred_30s')}({data.get('edge_risk')})"
+            )
+        elif topic == TOPIC_RISK:
+            write_row("risk", data)
+            print(
+                f"[RSK c={state['cycle_id']} {state['scenario']}] "
+                f"pred={data.get('pred_30s')}cm risk={data.get('risk')} "
+                f"dt={data.get('dt_risk')} src={data.get('source')}"
+            )
+
+    client = mqtt.Client(
+        mqtt.CallbackAPIVersion.VERSION2,
+        client_id=f"slinga_k5_logger_{random.randint(1000, 9999)}",
+    )
+    client.on_connect = on_connect
+    client.on_message = on_message
+    client.connect(args.broker, args.port, keepalive=15)
+    client.loop_start()
+
+    print("Commands: 'cycle <id> <scenario>' | 'note <text>' | 'pause' | 'resume' | 'status' | 'quit'")
+    try:
+        while True:
+            cmd = input().strip()
+            if not cmd:
+                continue
+            parts = cmd.split(maxsplit=2)
+            verb = parts[0].lower()
+
+            if verb == "quit":
+                break
+            elif verb == "pause":
+                with state_lock:
+                    state["paused"] = True
+                print("[LOGGER] PAUSED")
+            elif verb == "resume":
+                with state_lock:
+                    state["paused"] = False
+                print("[LOGGER] RESUMED")
+            elif verb == "status":
+                with state_lock:
+                    print(f"[LOGGER] cycle={state['cycle_id']} scenario={state['scenario']} paused={state['paused']} rows={state['rows_written']}")
+            elif verb == "cycle" and len(parts) >= 2:
+                with state_lock:
+                    state["cycle_id"] = int(parts[1])
+                    if len(parts) == 3:
+                        state["scenario"] = parts[2]
+                    print(f"[LOGGER] Switched -> cycle_id={state['cycle_id']} scenario={state['scenario']}")
+            elif verb == "note" and len(parts) >= 2:
+                text = cmd.split(maxsplit=1)[1]
+                with state_lock:
+                    state["pending_note"] = text
+                print(f"[LOGGER] Queued note for next row: '{text}'")
+            else:
+                print("Usage: cycle <id> <scenario> | note <text> | pause | resume | status | quit")
+    except (KeyboardInterrupt, EOFError):
+        pass
+    finally:
+        client.loop_stop()
+        client.disconnect()
+        csv_file.close()
+        print(f"[LOGGER] Saved {state['rows_written']} rows to {args.out}")
+
+
+if __name__ == "__main__":
+    main()
+
+========================================================================
+FILE: ml_backend\ml_predictor.py
+========================================================================
+"""
+Desa Slinga Flood EWS (Kelompok 5) — Live ML MQTT Predictor (v3 Locked)
+- Computes authoritative pred_30s from unscaled model_weights.json (100% identical to ESP32)
+- Applies authoritative risk rule (2-reading confirm + 13.5cm clear hysteresis + 0s float override)
+- Runs comparative DecisionTreeClassifier (clf_model.pkl) on raw features -> dt_risk (zero leakage)
+"""
+
+import argparse
+import json
+import os
+import random
+
+import joblib
+import paho.mqtt.client as mqtt
+import pandas as pd
+import sklearn
+
+TOPIC_TELEMETRY = "slinga_k5_244/flood/telemetry"
+TOPIC_RISK = "slinga_k5_244/flood/risk"
+
+THRESH_MEDIUM = 10.0
+THRESH_HIGH = 15.0
+THRESH_CLEAR = 13.5
+CONFIRM_READINGS = 2
+
+RISK_LABELS_ID = {
+    "LOW": "Hijau",
+    "MEDIUM": "Kuning",
+    "HIGH": "Merah",
+}
+
+
+class AuthoritativeRiskMachine:
+    def __init__(self):
+        self.state = "LOW"
+        self.high_count = 0
+        self.clear_count = 0
+
+    def update(self, pred_30s: float, float_alert: int) -> str:
+        if float_alert == 1:
+            self.state = "HIGH"
+            self.high_count = CONFIRM_READINGS
+            self.clear_count = 0
+            return self.state
+
+        if self.state == "HIGH":
+            if pred_30s < THRESH_CLEAR:
+                self.clear_count += 1
+                if self.clear_count >= CONFIRM_READINGS:
+                    self.state = "LOW" if pred_30s < THRESH_MEDIUM else "MEDIUM"
+                    self.clear_count = 0
+                    self.high_count = 0
+            else:
+                self.clear_count = 0
+        else:
+            if pred_30s >= THRESH_HIGH:
+                self.high_count += 1
+                if self.high_count >= CONFIRM_READINGS:
+                    self.state = "HIGH"
+                    self.high_count = 0
+                else:
+                    self.state = "MEDIUM"
+            else:
+                self.high_count = 0
+                self.state = "LOW" if pred_30s < THRESH_MEDIUM else "MEDIUM"
+        return self.state
+
+
+def load_weights(path: str) -> dict:
+    with open(path, "r", encoding="utf-8-sig") as f:
+        weights = json.load(f)
+    print(
+        f"[ML] Loaded weights ({weights.get('status', 'trained')}): "
+        f"b0={weights['b0']}, b1={weights['b1']}, b2={weights['b2']}, "
+        f"b3={weights['b3']}, use_humidity={weights.get('use_humidity', False)}"
+    )
+    return weights
+
+
+def load_classifier(path: str):
+    if not os.path.isfile(path):
+        print(f"[ML] Notice: {path} not found yet (Phase 0). dt_risk will publish 'UNLOADED'.")
+        return None
+    clf = joblib.load(path)
+    print(f"[ML] Loaded comparative DecisionTreeClassifier from {path}")
+    return clf
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Live scikit-learn MQTT Flood Predictor (v3)")
+    parser.add_argument("--broker", default="broker.hivemq.com", help="MQTT broker host")
+    parser.add_argument("--port", type=int, default=1883, help="MQTT broker port")
+    parser.add_argument("--weights", default="models/model_weights.json", help="Path to unscaled LR weights JSON")
+    parser.add_argument("--clf", default="models/clf_model.pkl", help="Path to DecisionTree .pkl")
+    args = parser.parse_args()
+
+    print(f"[ML] scikit-learn version: {sklearn.__version__}")
+    weights = load_weights(args.weights)
+    clf = load_classifier(args.clf)
+    risk_machine = AuthoritativeRiskMachine()
+
+    def on_connect(client, userdata, flags, reason_code, properties):
+        if reason_code == 0:
+            print(f"[ML] Connected to {args.broker}:{args.port} -> subscribed to {TOPIC_TELEMETRY}")
+            client.subscribe(TOPIC_TELEMETRY, qos=0)
+        else:
+            print(f"[ML] Connect failed: {reason_code}")
+
+    def on_message(client, userdata, msg):
+        try:
+            tel = json.loads(msg.payload.decode("utf-8"))
+        except json.JSONDecodeError:
+            return
+
+        h_now = float(tel.get("water_level_now", 0.0))
+        rise = float(tel.get("rise_speed", 0.0))
+        rain = float(tel.get("rain_value", 4095))
+        humidity = float(tel.get("humidity", 75.0))
+        float_alert = int(tel.get("float_alert", 0))
+
+        # 1. Exact same unscaled linear regression equation as ESP32
+        pred_30s = (
+            weights["b0"]
+            + weights["b1"] * h_now
+            + weights["b2"] * rise
+            + weights["b3"] * rain
+        )
+        if weights.get("use_humidity", False):
+            pred_30s += weights.get("b4", 0.0) * humidity
+        pred_30s = round(max(0.0, pred_30s), 1)
+
+        # 2. Authoritative risk badge (zero disagreement with pred_30s)
+        risk = risk_machine.update(pred_30s, float_alert)
+        label = RISK_LABELS_ID[risk]
+
+        # 3. Comparative Decision Tree on raw features (no pred_30s leakage)
+        if clf is not None:
+            feat_cols = weights.get("features", ["water_level_now", "rise_speed", "rain_value"])
+            row_map = {
+                "water_level_now": h_now,
+                "rise_speed": rise,
+                "rain_value": rain,
+                "humidity": humidity,
+            }
+            x_df = pd.DataFrame([[row_map[c] for c in feat_cols]], columns=feat_cols)
+            dt_risk = str(clf.predict(x_df)[0])
+        else:
+            dt_risk = "UNLOADED"
+
+        out_payload = {
+            "pred_30s": pred_30s,
+            "risk": risk,
+            "label": label,
+            "dt_risk": dt_risk,
+            "source": "python_ml",
+        }
+        client.publish(TOPIC_RISK, payload=json.dumps(out_payload), qos=0, retain=False)
+        print(
+            f"[PRED] h={h_now:4.1f} rise={rise:+4.1f} rain={int(rain):4d} float={float_alert} "
+            f"-> pred_30s={pred_30s:4.1f}cm risk={risk:6s} ({label}) dt={dt_risk}"
+        )
+
+    client = mqtt.Client(
+        mqtt.CallbackAPIVersion.VERSION2,
+        client_id=f"slinga_k5_ml_{random.randint(1000, 9999)}",
+    )
+    client.on_connect = on_connect
+    client.on_message = on_message
+    client.connect(args.broker, args.port, keepalive=15)
+
+    try:
+        client.loop_forever()
+    except KeyboardInterrupt:
+        print("\n[ML] Predictor stopped cleanly.")
+    finally:
+        client.disconnect()
+
+
+if __name__ == "__main__":
+    main()
+
+========================================================================
+FILE: ml_backend\train_flood_ml.py
+========================================================================
+"""
+Desa Slinga Flood EWS (Kelompok 5) — Leak-Free LeaveOneGroupOut ML Trainer (v3 Locked)
+
+Usage:
+  1) Phase 0 smoke-test ONLY (generates DEV_SYNTHETIC_ONLY.csv, verifies pipeline, delete CSV right after):
+     python train_flood_ml.py --make-smoke-csv
+     python train_flood_ml.py --csv DEV_SYNTHETIC_ONLY.csv --out-dir models
+     Remove-Item DEV_SYNTHETIC_ONLY.csv
+
+  2) Export Google Colab notebook (ml_backend/train_flood_ml.ipynb):
+     python train_flood_ml.py --export-notebook
+
+  3) Hackathon Day 1 official training:
+     python train_flood_ml.py --csv slinga_dataset_official.csv --out-dir models
+"""
+
+import argparse
+import json
+import os
+from datetime import datetime
+
+import joblib
+import numpy as np
+import pandas as pd
+import sklearn
+from sklearn.linear_model import LinearRegression
+from sklearn.metrics import (
+    accuracy_score,
+    confusion_matrix,
+    mean_absolute_error,
+    precision_score,
+    recall_score,
+    root_mean_squared_error,
+)
+from sklearn.model_selection import LeaveOneGroupOut
+from sklearn.tree import DecisionTreeClassifier
+
+RISK_ORDER = ["LOW", "MEDIUM", "HIGH"]
+
+
+def level_to_risk(level_cm: float) -> str:
+    if level_cm >= 15.0:
+        return "HIGH"
+    if level_cm >= 10.0:
+        return "MEDIUM"
+    return "LOW"
+
+
+def make_dev_synthetic_csv(path: str = "DEV_SYNTHETIC_ONLY.csv"):
+    """Phase 0 pipeline smoke-test ONLY. Delete before Day 1; NEVER show as results."""
+    rng = np.random.default_rng(42)
+    rows = []
+    # 12 cycles matching Day 1 distribution (2 drizzle, 2 medium, 5 heavy/varied, 3 stable high)
+    cycle_specs = [
+        (1, "drizzle"), (2, "drizzle"),
+        (3, "medium"), (4, "medium"),
+        (5, "heavy_steady"), (6, "heavy_steady"), (7, "heavy_steady"),
+        (8, "heavy_slow_fast"), (9, "heavy_pause_surge"),
+        (10, "stable_high"), (11, "stable_high"), (12, "stable_high"),
+    ]
+
+    for cid, scen in cycle_specs:
+        levels = []
+        rains = []
+        n_steps = 40  # 80s at 2s intervals
+        for i in range(n_steps):
+            noise = rng.normal(0, 0.15)
+            if scen == "drizzle":
+                h = 2.5 + 0.06 * i + noise
+                rain = int(rng.integers(2600, 3200))
+            elif scen == "medium":
+                h = 3.0 + 0.24 * i + noise
+                rain = int(rng.integers(1900, 2500))
+            elif scen == "heavy_steady":
+                h = 3.0 + 0.44 * i + noise
+                rain = int(rng.integers(900, 1450))
+            elif scen == "heavy_slow_fast":
+                h = (3.0 + 0.15 * i) if i < 15 else (5.25 + 0.62 * (i - 15))
+                h += noise
+                rain = int(rng.integers(1800, 2400) if i < 15 else rng.integers(850, 1300))
+            elif scen == "heavy_pause_surge":
+                if i < 10:
+                    h = 3.0 + 0.40 * i
+                elif i < 18:
+                    h = 7.0
+                else:
+                    h = 7.0 + 0.55 * (i - 18)
+                h += noise
+                rain = int(rng.integers(1100, 1600))
+            else:  # stable_high (Scenario A)
+                h = 11.5 + noise
+                rain = int(rng.integers(3600, 4050))
+            levels.append(float(np.clip(h, 0.0, 21.8)))
+            rains.append(rain)
+
+        for i in range(n_steps):
+            h_now = round(levels[i], 1)
+            h_prev = levels[max(0, i - 5)]  # 5 steps * 2s = 10s ago
+            rise_10s = round(h_now - h_prev, 1)
+            rows.append(
+                {
+                    "event_type": "telemetry",
+                    "cycle_id": cid,
+                    "scenario": scen,
+                    "water_level_now": h_now,
+                    "rise_speed": rise_10s,
+                    "rain_value": rains[i],
+                    "humidity": round(float(rng.normal(81.0, 1.5)), 1),
+                    "float_alert": 1 if h_now >= 15.5 else 0,
+                    "notes": "",
+                }
+            )
+
+    pd.DataFrame(rows).to_csv(path, index=False)
+    print(f"[SMOKE] Created {path} ({len(rows)} rows across 12 synthetic cycles). DELETE BEFORE DAY 1.")
+
+
+def load_and_prepare(csv_path: str) -> pd.DataFrame:
+    df = pd.read_csv(csv_path)
+    if "event_type" in df.columns:
+        df = df[df["event_type"] == "telemetry"].copy()
+
+    required = ["cycle_id", "water_level_now", "rise_speed", "rain_value", "humidity"]
+    for col in required:
+        if col not in df.columns:
+            raise ValueError(f"Missing required column '{col}' in {csv_path}")
+        df[col] = pd.to_numeric(df[col], errors="coerce")
+
+    df = df.dropna(subset=required).reset_index(drop=True)
+
+    # Leak-free target shift strictly within each cycle_id (15 steps * 2s = +30s)
+    df["target_level_t30"] = df.groupby("cycle_id")["water_level_now"].shift(-15)
+    df = df.dropna(subset=["target_level_t30"]).reset_index(drop=True)
+    df["target_risk"] = df["target_level_t30"].apply(level_to_risk)
+    return df
+
+
+def evaluate_logo(df: pd.DataFrame, feature_cols: list[str]) -> dict:
+    logo = LeaveOneGroupOut()
+    X = df[feature_cols]
+    y_reg = df["target_level_t30"].values
+    y_cls = df["target_risk"].values
+    groups = df["cycle_id"].values
+
+    maes_lr, rmses_lr, accs_lr = [], [], []
+    accs_dt, agree_rates = [], []
+    maes_b1, rmses_b1 = [], []
+    maes_b2, rmses_b2 = [], []
+
+    all_y_true_reg, all_y_pred_lr = [], []
+    all_y_true_cls, all_y_pred_lr_cls, all_y_pred_dt_cls = [], [], []
+    all_high_true, all_high_lr, all_high_static, all_high_rate = [], [], [], []
+
+    for train_idx, test_idx in logo.split(X, y_reg, groups):
+        X_tr, X_te = X.iloc[train_idx], X.iloc[test_idx]
+        y_tr_reg, y_te_reg = y_reg[train_idx], y_reg[test_idx]
+        y_tr_cls, y_te_cls = y_cls[train_idx], y_cls[test_idx]
+
+        # Authoritative Unscaled Linear Regression
+        lr = LinearRegression()
+        lr.fit(X_tr, y_tr_reg)
+        pred_lr = np.clip(lr.predict(X_te), 0.0, 25.0)
+        pred_lr_cls = np.array([level_to_risk(v) for v in pred_lr])
+
+        # Comparative Decision Tree (raw features only, zero pred_30s leakage)
+        dt = DecisionTreeClassifier(max_depth=4, random_state=42)
+        dt.fit(X_tr, y_tr_cls)
+        pred_dt_cls = dt.predict(X_te)
+
+        # Baselines 1 & 2 on identical test fold
+        h_now_te = df.iloc[test_idx]["water_level_now"].values
+        rise_te = df.iloc[test_idx]["rise_speed"].values
+        pred_b1 = h_now_te
+        pred_b2 = np.clip(h_now_te + 3.0 * rise_te, 0.0, 25.0)
+
+        maes_lr.append(mean_absolute_error(y_te_reg, pred_lr))
+        rmses_lr.append(root_mean_squared_error(y_te_reg, pred_lr))
+        accs_lr.append(accuracy_score(y_te_cls, pred_lr_cls) * 100.0)
+        accs_dt.append(accuracy_score(y_te_cls, pred_dt_cls) * 100.0)
+        agree_rates.append(np.mean(pred_lr_cls == pred_dt_cls) * 100.0)
+
+        maes_b1.append(mean_absolute_error(y_te_reg, pred_b1))
+        rmses_b1.append(root_mean_squared_error(y_te_reg, pred_b1))
+        maes_b2.append(mean_absolute_error(y_te_reg, pred_b2))
+        rmses_b2.append(root_mean_squared_error(y_te_reg, pred_b2))
+
+        all_y_true_reg.extend(y_te_reg)
+        all_y_pred_lr.extend(pred_lr)
+        all_y_true_cls.extend(y_te_cls)
+        all_y_pred_lr_cls.extend(pred_lr_cls)
+        all_y_pred_dt_cls.extend(pred_dt_cls)
+
+        # Baseline 3 binary HIGH alert comparison
+        all_high_true.extend((y_te_cls == "HIGH").astype(int))
+        all_high_lr.extend((pred_lr_cls == "HIGH").astype(int))
+        all_high_static.extend((h_now_te >= 15.0).astype(int))
+        all_high_rate.extend((pred_b2 >= 15.0).astype(int))
+
+    def high_metrics(y_true, y_pred):
+        yt, yp = np.array(y_true), np.array(y_pred)
+        fp = int(np.sum((yt == 0) & (yp == 1)))
+        tn = int(np.sum((yt == 0) & (yp == 0)))
+        far = (fp / (fp + tn) * 100.0) if (fp + tn) > 0 else 0.0
+        return {
+            "precision": precision_score(yt, yp, zero_division=0) * 100.0,
+            "recall": recall_score(yt, yp, zero_division=0) * 100.0,
+            "false_alarm_rate": far,
+        }
+
+    return {
+        "lr_mae_mean": float(np.mean(maes_lr)),
+        "lr_mae_sd": float(np.std(maes_lr)),
+        "lr_rmse_mean": float(np.mean(rmses_lr)),
+        "lr_rmse_sd": float(np.std(rmses_lr)),
+        "lr_acc_mean": float(np.mean(accs_lr)),
+        "lr_acc_sd": float(np.std(accs_lr)),
+        "dt_acc_mean": float(np.mean(accs_dt)),
+        "dt_acc_sd": float(np.std(accs_dt)),
+        "agreement_mean": float(np.mean(agree_rates)),
+        "b1_mae_mean": float(np.mean(maes_b1)),
+        "b1_mae_sd": float(np.std(maes_b1)),
+        "b1_rmse_mean": float(np.mean(rmses_b1)),
+        "b1_rmse_sd": float(np.std(rmses_b1)),
+        "b2_mae_mean": float(np.mean(maes_b2)),
+        "b2_mae_sd": float(np.std(maes_b2)),
+        "b2_rmse_mean": float(np.mean(rmses_b2)),
+        "b2_rmse_sd": float(np.std(rmses_b2)),
+        "high_lr": high_metrics(all_high_true, all_high_lr),
+        "high_static_15cm": high_metrics(all_high_true, all_high_static),
+        "high_rate_rule": high_metrics(all_high_true, all_high_rate),
+        "cm_lr": confusion_matrix(all_y_true_cls, all_y_pred_lr_cls, labels=RISK_ORDER),
+        "cm_dt": confusion_matrix(all_y_true_cls, all_y_pred_dt_cls, labels=RISK_ORDER),
+        "y_true_reg": np.array(all_y_true_reg),
+        "y_pred_lr": np.array(all_y_pred_lr),
+    }
+
+
+def save_plots(res: dict, out_dir: str):
+    try:
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+    except ImportError:
+        print("[PLOTS] matplotlib not installed locally — skipping PNG export (works automatically in Colab).")
+        return
+
+    # 1. Baseline MAE comparison bar chart
+    labels = ["No-Change\n(Baseline 1)", "Linear Extrap.\n(Baseline 2)", "Unscaled ML LR\n(Authoritative)"]
+    means = [res["b1_mae_mean"], res["b2_mae_mean"], res["lr_mae_mean"]]
+    sds = [res["b1_mae_sd"], res["b2_mae_sd"], res["lr_mae_sd"]]
+    plt.figure(figsize=(7, 4.5))
+    plt.bar(labels, means, yerr=sds, capsize=6)
+    plt.ylabel("LOGO MAE (cm)")
+    plt.title("30s Water-Level Forecast Error (LeaveOneGroupOut Mean ± SD)")
+    plt.tight_layout()
+    plt.savefig(os.path.join(out_dir, "baseline_comparison.png"), dpi=150)
+    plt.close()
+
+    # 2. Confusion Matrix (Authoritative LR-Threshold vs. Decision Tree)
+    fig, axes = plt.subplots(1, 2, figsize=(10, 4))
+    for ax, cm, title in [
+        (axes[0], res["cm_lr"], "Authoritative LR-Threshold"),
+        (axes[1], res["cm_dt"], "Comparative Decision Tree"),
+    ]:
+        ax.imshow(cm, cmap="Blues")
+        ax.set_xticks(range(3), RISK_ORDER)
+        ax.set_yticks(range(3), RISK_ORDER)
+        ax.set_xlabel("Predicted")
+        ax.set_ylabel("Actual (t+30s)")
+        ax.set_title(title)
+        for i in range(3):
+            for j in range(3):
+                ax.text(j, i, str(cm[i, j]), ha="center", va="center")
+    plt.tight_layout()
+    plt.savefig(os.path.join(out_dir, "confusion_matrix.png"), dpi=150)
+    plt.close()
+
+    # 3. Actual vs Predicted curve
+    plt.figure(figsize=(8, 4.5))
+    plt.plot(res["y_true_reg"], label="Actual h(t+30s)", linewidth=1.6)
+    plt.plot(res["y_pred_lr"], label="Predicted h(t+30s)", linestyle="--", linewidth=1.4)
+    plt.axhline(15.0, color="red", linestyle=":", label="15 cm Danger Threshold")
+    plt.xlabel("Validation Sample Index (Held-Out LOGO Folds)")
+    plt.ylabel("Water Level (cm)")
+    plt.title("Actual vs. Predicted Water Level (+30s)")
+    plt.legend()
+    plt.tight_layout()
+    plt.savefig(os.path.join(out_dir, "actual_vs_predicted.png"), dpi=150)
+    plt.close()
+    print(f"[PLOTS] Saved 3 evaluation charts into {out_dir}/")
+
+
+def run_training(csv_path: str, out_dir: str):
+    os.makedirs(out_dir, exist_ok=True)
+    df = load_and_prepare(csv_path)
+    n_cycles = df["cycle_id"].nunique()
+    print(f"\n=== Desa Slinga ML Training (sklearn=={sklearn.__version__}) ===")
+    print(f"Dataset: {csv_path} | Valid shifted rows: {len(df)} | Cycles: {n_cycles}")
+
+    base_feats = ["water_level_now", "rise_speed", "rain_value"]
+    hum_feats = base_feats + ["humidity"]
+
+    res_base = evaluate_logo(df, base_feats)
+    res_hum = evaluate_logo(df, hum_feats)
+
+    # Honest humidity ablation rule (keep humidity ONLY if it clearly improves LOGO MAE)
+    use_humidity = (res_hum["lr_mae_mean"] + 0.05) < res_base["lr_mae_mean"]
+    chosen_feats = hum_feats if use_humidity else base_feats
+    res = res_hum if use_humidity else res_base
+
+    print("\n--- 1. Honest Humidity Ablation (LeaveOneGroupOut) ---")
+    print(f"  Without humidity (3 features): MAE = {res_base['lr_mae_mean']:.2f} ± {res_base['lr_mae_sd']:.2f} cm")
+    print(f"  With humidity    (4 features): MAE = {res_hum['lr_mae_mean']:.2f} ± {res_hum['lr_mae_sd']:.2f} cm")
+    print(f"  Decision -> {'KEEP humidity' if use_humidity else 'DROP humidity (keep DHT22 for UI context only)'}")
+
+    print("\n--- 2. LeaveOneGroupOut Results & Honest Baselines (Mean ± SD) ---")
+    print(f"  Baseline 1 (No-Change)         : MAE = {res['b1_mae_mean']:.2f} ± {res['b1_mae_sd']:.2f} cm | RMSE = {res['b1_rmse_mean']:.2f} ± {res['b1_rmse_sd']:.2f} cm")
+    print(f"  Baseline 2 (Linear Extrap. 3x) : MAE = {res['b2_mae_mean']:.2f} ± {res['b2_mae_sd']:.2f} cm | RMSE = {res['b2_rmse_mean']:.2f} ± {res['b2_rmse_sd']:.2f} cm")
+    print(f"  Authoritative Unscaled ML LR   : MAE = {res['lr_mae_mean']:.2f} ± {res['lr_mae_sd']:.2f} cm | RMSE = {res['lr_rmse_mean']:.2f} ± {res['lr_rmse_sd']:.2f} cm")
+    print(f"  Authoritative Risk Accuracy    : {res['lr_acc_mean']:.1f} ± {res['lr_acc_sd']:.1f}%")
+    print(f"  Comparative Decision Tree Acc  : {res['dt_acc_mean']:.1f} ± {res['dt_acc_sd']:.1f}% | Agreement with LR = {res['agreement_mean']:.1f}%")
+
+    print("\n--- 3. Baseline 3 (HIGH Alert Precision / Recall / False-Alarm Rate) ---")
+    for name, key in [
+        ("Static 15cm Alarm", "high_static_15cm"),
+        ("Rate-of-Rise Rule", "high_rate_rule"),
+        ("Authoritative ML ", "high_lr"),
+    ]:
+        m = res[key]
+        print(f"  {name}: Precision={m['precision']:5.1f}% | Recall={m['recall']:5.1f}% | False-Alarm Rate={m['false_alarm_rate']:5.1f}%")
+
+    # Final refit on all cycles
+    final_lr = LinearRegression().fit(df[chosen_feats], df["target_level_t30"])
+    final_dt = DecisionTreeClassifier(max_depth=4, random_state=42).fit(df[chosen_feats], df["target_risk"])
+
+    b0 = float(final_lr.intercept_)
+    b1 = float(final_lr.coef_[0])
+    b2 = float(final_lr.coef_[1])
+    b3 = float(final_lr.coef_[2])
+    b4 = float(final_lr.coef_[3]) if use_humidity else 0.0
+
+    weights_obj = {
+        "model_type": "unscaled_linear_regression",
+        "status": "trained_smoke_test" if "SYNTHETIC" in csv_path.upper() else "trained_official",
+        "trained_at": datetime.now().isoformat(timespec="seconds"),
+        "sklearn_version": sklearn.__version__,
+        "cycles_used": int(n_cycles),
+        "rows_used": int(len(df)),
+        "b0": round(b0, 6),
+        "b1": round(b1, 6),
+        "b2": round(b2, 6),
+        "b3": round(b3, 6),
+        "use_humidity": bool(use_humidity),
+        "b4": round(b4, 6),
+        "features": chosen_feats,
+        "logo_mae_mean": round(res["lr_mae_mean"], 3),
+        "logo_mae_sd": round(res["lr_mae_sd"], 3),
+        "logo_rmse_mean": round(res["lr_rmse_mean"], 3),
+        "logo_risk_acc_mean": round(res["lr_acc_mean"], 2),
+        "dt_agreement_pct": round(res["agreement_mean"], 2),
+    }
+
+    weights_path = os.path.join(out_dir, "model_weights.json")
+    clf_path = os.path.join(out_dir, "clf_model.pkl")
+    with open(weights_path, "w", encoding="utf-8") as f:
+        json.dump(weights_obj, f, indent=2)
+    joblib.dump(final_dt, clf_path)
+
+    save_plots(res, out_dir)
+
+    print(f"\n[EXPORT] Saved {weights_path} and {clf_path}")
+    print("\n--- PASTE THESE EXACT LINES INTO firmware/main_mqtt/main_mqtt.ino ---")
+    print(f"constexpr float B0_INTERCEPT  = {b0:.6f}f;")
+    print(f"constexpr float B1_WATER_LVL  = {b1:.6f}f;")
+    print(f"constexpr float B2_RISE_SPEED = {b2:.6f}f;")
+    print(f"constexpr float B3_RAIN_VAL   = {b3:.6f}f;")
+    print(f"#define USE_HUMIDITY_FEATURE {1 if use_humidity else 0}")
+    print(f"constexpr float B4_HUMIDITY   = {b4:.6f}f;")
+
+
+def export_colab_notebook(nb_path: str = "train_flood_ml.ipynb"):
+    """Generates a ready-to-upload Google Colab notebook calling this exact pipeline."""
+    with open(__file__, "r", encoding="utf-8") as f:
+        script_src = f.read()
+
+    cells = [
+        {
+            "cell_type": "markdown",
+            "metadata": {},
+            "source": [
+                "# Desa Slinga Predictive Flood EWS — Leak-Free ML Training (Kelompok 5)\n",
+                "Run cells top-to-bottom on Day 1 after uploading `slinga_dataset_official.csv`.\n",
+                "Pins `scikit-learn==1.6.1` to match `ml_backend/.venv`.",
+            ],
+        },
+        {
+            "cell_type": "code",
+            "execution_count": None,
+            "metadata": {},
+            "outputs": [],
+            "source": [
+                "!pip -q install scikit-learn==1.6.1 joblib==1.6.0\n",
+                "import sklearn, pandas, numpy, joblib\n",
+                "print('Pinned versions:', sklearn.__version__, pandas.__version__, numpy.__version__, joblib.__version__)\n",
+            ],
+        },
+        {
+            "cell_type": "code",
+            "execution_count": None,
+            "metadata": {},
+            "outputs": [],
+            "source": [
+                "# Upload slinga_dataset_official.csv from Track B laptop\n",
+                "from google.colab import files\n",
+                "uploaded = files.upload()\n",
+                "CSV_FILE = list(uploaded.keys())[0]\n",
+                "print('Loaded file:', CSV_FILE)\n",
+            ],
+        },
+        {
+            "cell_type": "code",
+            "execution_count": None,
+            "metadata": {},
+            "outputs": [],
+            "source": [
+                "# Write trainer module & execute LeaveOneGroupOut training + baselines + export\n",
+                f"with open('train_flood_ml.py', 'w', encoding='utf-8') as f:\n",
+                f"    f.write({script_src!r})\n",
+                "import train_flood_ml\n",
+                "train_flood_ml.run_training(CSV_FILE, 'models')\n",
+            ],
+        },
+        {
+            "cell_type": "code",
+            "execution_count": None,
+            "metadata": {},
+            "outputs": [],
+            "source": [
+                "# Download model_weights.json, clf_model.pkl, and evaluation charts\n",
+                "import shutil\n",
+                "shutil.make_archive('slinga_day1_models', 'zip', 'models')\n",
+                "files.download('slinga_day1_models.zip')\n",
+            ],
+        },
+    ]
+
+    nb = {
+        "cells": cells,
+        "metadata": {
+            "kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"},
+            "language_info": {"name": "python", "version": "3.11"},
+        },
+        "nbformat": 4,
+        "nbformat_minor": 5,
+    }
+    with open(nb_path, "w", encoding="utf-8") as f:
+        json.dump(nb, f, indent=2)
+    print(f"[COLAB] Exported {nb_path} cleanly.")
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--csv", help="Input dataset CSV path")
+    parser.add_argument("--out-dir", default="models", help="Output directory for weights, pkl, plots")
+    parser.add_argument("--make-smoke-csv", action="store_true", help="Create DEV_SYNTHETIC_ONLY.csv for Phase 0 test")
+    parser.add_argument("--export-notebook", action="store_true", help="Generate train_flood_ml.ipynb for Colab")
+    args = parser.parse_args()
+
+    if args.make_smoke_csv:
+        make_dev_synthetic_csv()
+    elif args.export_notebook:
+        export_colab_notebook()
+    elif args.csv:
+        run_training(args.csv, args.out_dir)
+    else:
+        parser.print_help()
+
+========================================================================
+FILE: flutter_app\pubspec.yaml
+========================================================================
+name: slinga_flood_ews
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number is used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+# In Windows, build-name is used as the major, minor, and patch parts
+# of the product and file versions while build-number is used as the build suffix.
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+  mqtt_client: ^10.14.0
+  fl_chart: ^1.3.2
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^6.0.0
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  # assets:
+  #   - images/a_dot_burr.jpeg
+  #   - images/a_dot_ham.jpeg
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  # fonts:
+  #   - family: Schyler
+  #     fonts:
+  #       - asset: fonts/Schyler-Regular.ttf
+  #       - asset: fonts/Schyler-Italic.ttf
+  #         style: italic
+  #   - family: Trajan Pro
+  #     fonts:
+  #       - asset: fonts/TrajanPro.ttf
+  #       - asset: fonts/TrajanPro_Bold.ttf
+  #         weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package
+
+
+========================================================================
+FILE: flutter_app\android\app\src\main\AndroidManifest.xml
+========================================================================
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+<uses-permission android:name="android.permission.VIBRATE" />
+    <application
+        android:label="slinga_flood_ews"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Specifies an Android theme to apply to this Activity as soon as
+                 the Android process has started. This theme is visible to the user
+                 while the Flutter UI initializes. After that, this theme continues
+                 to determine the Window background behind the Flutter UI. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+    </application>
+    <!-- Required to query activities that can process text, see:
+         https://developer.android.com/training/package-visibility and
+         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+
+         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+    </queries>
+</manifest>
+
+
+========================================================================
+FILE: flutter_app\android\app\src\main\kotlin\id\uinsaizu\k5\slinga_flood_ews\MainActivity.kt
+========================================================================
+package id.uinsaizu.k5.slinga_flood_ews
+
+import android.media.AudioManager
+import android.media.ToneGenerator
+import io.flutter.embedding.android.FlutterActivity
+import io.flutter.embedding.engine.FlutterEngine
+import io.flutter.plugin.common.MethodChannel
+
+class MainActivity : FlutterActivity() {
+    private val channelName = "id.uinsaizu.k5.slinga_flood_ews/alert"
+
+    override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
+        super.configureFlutterEngine(flutterEngine)
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, channelName)
+            .setMethodCallHandler { call, result ->
+                if (call.method == "playAlarm") {
+                    try {
+                        val tg = ToneGenerator(AudioManager.STREAM_ALARM, 90)
+                        tg.startTone(ToneGenerator.TONE_CDMA_ALERT_CALL_GUARD, 600)
+                        result.success(true)
+                    } catch (e: Exception) {
+                        result.error("TONE_ERR", e.message, null)
+                    }
+                } else {
+                    result.notImplemented()
+                }
+            }
+    }
+}
+
+========================================================================
+FILE: flutter_app\lib\main.dart
+========================================================================
+import 'dart:async';
+import 'dart:convert';
+import 'dart:math';
+
+import 'package:fl_chart/fl_chart.dart';
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:mqtt_client/mqtt_client.dart';
+import 'package:mqtt_client/mqtt_server_client.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  runApp(const SlingaFloodApp());
+}
+
+class SlingaFloodApp extends StatelessWidget {
+  const SlingaFloodApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Slinga Flood EWS',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: const Color(0xFF0F766E),
+          brightness: Brightness.light,
+        ),
+        useMaterial3: true,
+        scaffoldBackgroundColor: const Color(0xFFF3F6F9),
+      ),
+      home: const FloodDashboardPage(),
+    );
+  }
+}
+
+class WaterSample {
+  final DateTime timestamp;
+  final double levelCm;
+  const WaterSample(this.timestamp, this.levelCm);
+}
+
+class FloodDashboardPage extends StatefulWidget {
+  const FloodDashboardPage({super.key});
+
+  @override
+  State<FloodDashboardPage> createState() => _FloodDashboardPageState();
+}
+
+class _FloodDashboardPageState extends State<FloodDashboardPage> {
+  // Locked MQTT topics (SPEC_MQTT_AND_PINOUT.md v3)
+  static const String _topicPrefix = 'slinga_k5_244/flood';
+  static const String _topicStatus = '$_topicPrefix/status';
+  static const String _topicTelemetry = '$_topicPrefix/telemetry';
+  static const String _topicRisk = '$_topicPrefix/risk';
+  static const int _mqttPort = 1883;
+  static const String _publicBroker = 'broker.hivemq.com';
+
+  // Locked staleness & alert thresholds
+  static const int _telemetryStaleSec = 8;
+  static const int _riskStaleSec = 6;
+  static const int _alertCooldownSec = 10;
+
+  static const MethodChannel _alertChannel = MethodChannel(
+    'id.uinsaizu.k5.slinga_flood_ews/alert',
+  );
+
+  // Broker config state
+  bool _useLocalBroker = false;
+  String _localBrokerIp = '192.168.43.100';
+  String _connStateLabel = 'Menghubungkan...';
+  bool _isMuted = false;
+
+  MqttServerClient? _client;
+  StreamSubscription<List<MqttReceivedMessage<MqttMessage>>>? _mqttSub;
+  Timer? _stalenessTimer;
+
+  // Live telemetry state
+  String _deviceStatus = 'unknown';
+  DateTime? _lastTelemetryAt;
+  DateTime? _lastRiskAt;
+  DateTime? _lastAlertSoundAt;
+
+  double _waterLevelNow = 0.0;
+  double _riseSpeed = 0.0;
+  int _rainValue = 4095;
+  double _humidity = 75.0;
+  int _floatAlert = 0;
+
+  // Edge fallback values from ESP32 telemetry
+  double _edgePred30s = 0.0;
+  String _edgeRisk = 'LOW';
+
+  // Authoritative Python ML values from risk topic
+  double _remotePred30s = 0.0;
+  String _remoteRisk = 'LOW';
+  String _dtRisk = '--';
+  String _riskSource = 'python_ml';
+
+  final List<WaterSample> _history = [];
+
+  String get _activeBroker => _useLocalBroker ? _localBrokerIp : _publicBroker;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadPrefsAndConnect();
+    // 1s ticker drives dual staleness banners even when MQTT goes completely silent
+    _stalenessTimer = Timer.periodic(const Duration(seconds: 1), (_) {
+      if (!mounted) return;
+      _pruneOldHistory();
+      setState(() {});
+    });
+  }
+
+  @override
+  void dispose() {
+    _stalenessTimer?.cancel();
+    _disconnectMqtt();
+    super.dispose();
+  }
+
+  Future<void> _loadPrefsAndConnect() async {
+    final prefs = await SharedPreferences.getInstance();
+    setState(() {
+      _useLocalBroker = prefs.getBool('use_local_broker') ?? false;
+      _localBrokerIp = prefs.getString('local_broker_ip') ?? '192.168.43.100';
+    });
+    await _connectMqtt();
+  }
+
+  Future<void> _saveBrokerPrefs() async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setBool('use_local_broker', _useLocalBroker);
+    await prefs.setString('local_broker_ip', _localBrokerIp);
+  }
+
+  void _disconnectMqtt() {
+    _mqttSub?.cancel();
+    _mqttSub = null;
+    try {
+      _client?.disconnect();
+    } catch (_) {}
+    _client = null;
+  }
+
+  Future<void> _connectMqtt() async {
+    _disconnectMqtt();
+    if (!mounted) return;
+    setState(() {
+      _connStateLabel = 'Menghubungkan ke $_activeBroker...';
+    });
+
+    final clientId =
+        'slinga_k5_app_${DateTime.now().millisecondsSinceEpoch}_${Random().nextInt(999)}';
+    final client = MqttServerClient(_activeBroker, clientId)
+      ..port = _mqttPort
+      ..keepAlivePeriod = 20
+      ..connectTimeoutPeriod = 6000
+      ..autoReconnect = true
+      ..resubscribeOnAutoReconnect = true
+      ..logging(on: false);
+
+    client.onConnected = () {
+      if (!mounted) return;
+      setState(() => _connStateLabel = 'Terhubung ($_activeBroker)');
+    };
+    client.onDisconnected = () {
+      if (!mounted) return;
+      setState(() => _connStateLabel = 'Terputus ($_activeBroker)');
+    };
+    client.onAutoReconnect = () {
+      if (!mounted) return;
+      setState(() => _connStateLabel = 'Menyambung ulang...');
+    };
+
+    client.connectionMessage = MqttConnectMessage()
+        .withClientIdentifier(clientId)
+        .startClean()
+        .withWillQos(MqttQos.atMostOnce);
+
+    _client = client;
+
+    try {
+      await client.connect();
+      if (client.connectionStatus?.state == MqttConnectionState.connected) {
+        client.subscribe('$_topicPrefix/#', MqttQos.atMostOnce);
+        _mqttSub = client.updates?.listen(_onMqttMessages);
+      } else {
+        if (mounted) {
+          setState(() => _connStateLabel = 'Gagal terhubung');
+        }
+      }
+    } catch (e) {
+      if (mounted) {
+        setState(() => _connStateLabel = 'Koneksi gagal (cek Wi-Fi/Broker)');
+      }
+    }
+  }
+
+  void _onMqttMessages(List<MqttReceivedMessage<MqttMessage>> events) {
+    for (final event in events) {
+      final topic = event.topic;
+      final pubMsg = event.payload as MqttPublishMessage;
+      final payload = MqttPublishPayload.bytesToStringAsString(
+        pubMsg.payload.message,
+      ).trim();
+
+      if (topic == _topicStatus) {
+        setState(() {
+          _deviceStatus = payload.toLowerCase();
+        });
+        continue;
+      }
+
+      Map<String, dynamic> data;
+      try {
+        data = jsonDecode(payload) as Map<String, dynamic>;
+      } catch (_) {
+        continue;
+      }
+
+      final now = DateTime.now();
+
+      if (topic == _topicTelemetry) {
+        final hNow = (data['water_level_now'] as num?)?.toDouble() ?? 0.0;
+        final rise = (data['rise_speed'] as num?)?.toDouble() ?? 0.0;
+        final rain = (data['rain_value'] as num?)?.toInt() ?? 4095;
+        final hum = (data['humidity'] as num?)?.toDouble() ?? 75.0;
+        final floatAl = (data['float_alert'] as num?)?.toInt() ?? 0;
+        final edgePred = (data['edge_pred_30s'] as num?)?.toDouble() ?? hNow;
+        final edgeR = (data['edge_risk'] as String?)?.toUpperCase() ?? 'LOW';
+
+        setState(() {
+          _lastTelemetryAt = now;
+          if (_deviceStatus == 'offline' || _deviceStatus == 'unknown') {
+            _deviceStatus = 'online';
+          }
+          _waterLevelNow = hNow;
+          _riseSpeed = rise;
+          _rainValue = rain;
+          _humidity = hum;
+          _floatAlert = floatAl;
+          _edgePred30s = edgePred;
+          _edgeRisk = edgeR;
+          _history.add(WaterSample(now, hNow));
+          _pruneOldHistory();
+        });
+        _maybeTriggerAlarm();
+      } else if (topic == _topicRisk) {
+        final pred = (data['pred_30s'] as num?)?.toDouble() ?? _edgePred30s;
+        final r = (data['risk'] as String?)?.toUpperCase() ?? 'LOW';
+        final dt = (data['dt_risk'] as String?)?.toUpperCase() ?? '--';
+        final src = (data['source'] as String?) ?? 'python_ml';
+
+        setState(() {
+          _lastRiskAt = now;
+          _remotePred30s = pred;
+          _remoteRisk = r;
+          _dtRisk = dt;
+          _riskSource = src;
+        });
+        _maybeTriggerAlarm();
+      }
+    }
+  }
+
+  void _pruneOldHistory() {
+    final cutoff = DateTime.now().subtract(const Duration(seconds: 65));
+    _history.removeWhere((s) => s.timestamp.isBefore(cutoff));
+  }
+
+  // Dual staleness calculations
+  int? get _telemetryAgeSec => _lastTelemetryAt == null
+      ? null
+      : DateTime.now().difference(_lastTelemetryAt!).inSeconds;
+
+  int? get _riskAgeSec => _lastRiskAt == null
+      ? null
+      : DateTime.now().difference(_lastRiskAt!).inSeconds;
+
+  bool get _isDeviceOffline {
+    if (_deviceStatus == 'offline') return true;
+    final age = _telemetryAgeSec;
+    return age == null || age > _telemetryStaleSec;
+  }
+
+  bool get _isEdgeMode {
+    if (_isDeviceOffline) return false;
+    final rAge = _riskAgeSec;
+    return rAge == null || rAge > _riskStaleSec;
+  }
+
+  double get _activePred30s => _isEdgeMode ? _edgePred30s : _remotePred30s;
+
+  String get _activeRisk {
+    if (_isDeviceOffline) return 'OFFLINE';
+    if (_floatAlert == 1) return 'HIGH';
+    return _isEdgeMode ? _edgeRisk : _remoteRisk;
+  }
+
+  String get _rainLabel {
+    // FC-37 analog ADC: dry ~3800-4095, wet drops lower
+    if (_rainValue < 1800) return 'Deras';
+    if (_rainValue < 3200) return 'Gerimis';
+    return 'Kering';
+  }
+
+  Future<void> _maybeTriggerAlarm() async {
+    if (_isMuted || _isDeviceOffline) return;
+    if (_activeRisk != 'HIGH' && _floatAlert != 1) return;
+
+    final now = DateTime.now();
+    if (_lastAlertSoundAt != null &&
+        now.difference(_lastAlertSoundAt!).inSeconds < _alertCooldownSec) {
+      return;
+    }
+    _lastAlertSoundAt = now;
+
+    HapticFeedback.heavyImpact();
+    try {
+      await _alertChannel.invokeMethod('playAlarm');
+    } catch (_) {
+      SystemSound.play(SystemSoundType.alert);
+    }
+  }
+
+  Color _riskColor(String risk) {
+    switch (risk) {
+      case 'HIGH':
+        return const Color(0xFFDC2626);
+      case 'MEDIUM':
+        return const Color(0xFFD97706);
+      case 'LOW':
+        return const Color(0xFF16A34A);
+      default:
+        return const Color(0xFF64748B);
+    }
+  }
+
+  String _riskIndonesian(String risk) {
+    switch (risk) {
+      case 'HIGH':
+        return 'TINGGI (BAHAYA)';
+      case 'MEDIUM':
+        return 'SEDANG (SIAGA)';
+      case 'LOW':
+        return 'RENDAH (AMAN)';
+      default:
+        return 'OFFLINE / USANG';
+    }
+  }
+
+  void _openBrokerSheet() {
+    final ipController = TextEditingController(text: _localBrokerIp);
+    bool tempLocal = _useLocalBroker;
+
+    showModalBottomSheet(
+      context: context,
+      isScrollControlled: true,
+      shape: const RoundedRectangleBorder(
+        borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
+      ),
+      builder: (ctx) {
+        return StatefulBuilder(
+          builder: (ctx, setModalState) {
+            return SafeArea(
+              top: false,
+              child: Padding(
+                padding: EdgeInsets.only(
+                  left: 20,
+                  right: 20,
+                  top: 20,
+                  bottom: MediaQuery.of(ctx).viewInsets.bottom + 24,
+                ),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Text(
+                      'Pengaturan Broker MQTT (Port 1883)',
+                      style: TextStyle(
+                        fontSize: 17,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    const SizedBox(height: 8),
+                    SwitchListTile(
+                      contentPadding: EdgeInsets.zero,
+                      title: const Text(
+                        'Gunakan Broker Lokal (Failover Hotspot)',
+                      ),
+                      subtitle: Text(
+                        tempLocal
+                            ? 'Mosquitto di Laptop Role 6 (2.4 GHz Hotspot)'
+                            : 'Publik: $_publicBroker',
+                      ),
+                      value: tempLocal,
+                      onChanged: (v) => setModalState(() => tempLocal = v),
+                    ),
+                    if (tempLocal) ...[
+                      const SizedBox(height: 8),
+                      TextField(
+                        controller: ipController,
+                        keyboardType: const TextInputType.numberWithOptions(
+                          decimal: true,
+                        ),
+                        decoration: const InputDecoration(
+                          labelText: 'IP Laptop Mosquitto',
+                          hintText: '192.168.43.100',
+                          border: OutlineInputBorder(),
+                        ),
+                      ),
+                    ],
+                    const SizedBox(height: 16),
+                    SizedBox(
+                      width: double.infinity,
+                      child: FilledButton.icon(
+                        icon: const Icon(Icons.sync),
+                        label: const Text('Simpan & Sambungkan Ulang'),
+                        onPressed: () async {
+                          final ip = ipController.text.trim();
+                          setState(() {
+                            _useLocalBroker = tempLocal;
+                            if (ip.isNotEmpty) _localBrokerIp = ip;
+                          });
+                          await _saveBrokerPrefs();
+                          if (ctx.mounted) Navigator.pop(ctx);
+                          await _connectMqtt();
+                        },
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            );
+          },
+        );
+      },
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final offline = _isDeviceOffline;
+    final edgeMode = _isEdgeMode;
+    final risk = _activeRisk;
+    final riskClr = _riskColor(risk);
+    final ageSec = _telemetryAgeSec;
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const Text(
+              'Desa Slinga Flood EWS',
+              style: TextStyle(fontSize: 17, fontWeight: FontWeight.bold),
+            ),
+            Text(
+              _connStateLabel,
+              style: const TextStyle(fontSize: 11, color: Colors.black54),
+            ),
+          ],
+        ),
+        actions: [
+          IconButton(
+            tooltip: _isMuted ? 'Aktifkan Suara Alarm' : 'Bisukan Alarm',
+            icon: Icon(_isMuted ? Icons.volume_off : Icons.volume_up),
+            onPressed: () => setState(() => _isMuted = !_isMuted),
+          ),
+          IconButton(
+            tooltip: 'Ganti Broker MQTT',
+            icon: const Icon(Icons.settings_ethernet),
+            onPressed: _openBrokerSheet,
+          ),
+        ],
+      ),
+      body: SafeArea(
+        top: false,
+        child: SingleChildScrollView(
+          padding: const EdgeInsets.all(14),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              _buildStatusBanner(offline, edgeMode, ageSec),
+              const SizedBox(height: 12),
+              _buildRiskAndPredictionCard(offline, edgeMode, risk, riskClr),
+              const SizedBox(height: 12),
+              _buildSensorGrid(offline),
+              const SizedBox(height: 12),
+              _buildChartCard(offline, riskClr),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  Widget _buildStatusBanner(bool offline, bool edgeMode, int? ageSec) {
+    Color bg;
+    Color fg;
+    IconData icon;
+    String title;
+    String subtitle;
+
+    if (offline) {
+      bg = const Color(0xFFE2E8F0);
+      fg = const Color(0xFF334155);
+      icon = Icons.cloud_off;
+      title = 'PERANGKAT OFFLINE / DATA USANG';
+      subtitle = ageSec == null
+          ? 'Menunggu data telemetri pertama dari ESP32...'
+          : 'Terakhir diperbarui: ${ageSec}d lalu (status: $_deviceStatus)';
+    } else if (edgeMode) {
+      bg = const Color(0xFFFEF3C7);
+      fg = const Color(0xFF92400E);
+      icon = Icons.memory;
+      title = 'EDGE MODE (LAPTOP OFFLINE)';
+      subtitle =
+          'Stream Python ML diam > ${_riskStaleSec}d • Menggunakan prediksi lokal ESP32';
+    } else {
+      bg = const Color(0xFFDCFCE7);
+      fg = const Color(0xFF166534);
+      icon = Icons.sensors;
+      title = 'LIVE ONLINE • PYTHON ML AKTIF';
+      subtitle = 'Diperbarui ${ageSec ?? 0}d lalu • Sumber: $_riskSource';
+    }
+
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+      decoration: BoxDecoration(
+        color: bg,
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: fg.withValues(alpha: 0.35)),
+      ),
+      child: Row(
+        children: [
+          Icon(icon, color: fg, size: 24),
+          const SizedBox(width: 10),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  title,
+                  style: TextStyle(
+                    color: fg,
+                    fontWeight: FontWeight.w800,
+                    fontSize: 13,
+                  ),
+                ),
+                Text(subtitle, style: TextStyle(color: fg, fontSize: 11.5)),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildRiskAndPredictionCard(
+    bool offline,
+    bool edgeMode,
+    String risk,
+    Color riskClr,
+  ) {
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: riskClr.withValues(alpha: 0.5), width: 1.8),
+        boxShadow: [
+          BoxShadow(
+            color: riskClr.withValues(alpha: 0.12),
+            blurRadius: 10,
+            offset: const Offset(0, 4),
+          ),
+        ],
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Container(
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 12,
+                  vertical: 6,
+                ),
+                decoration: BoxDecoration(
+                  color: riskClr,
+                  borderRadius: BorderRadius.circular(20),
+                ),
+                child: Text(
+                  _riskIndonesian(risk),
+                  style: const TextStyle(
+                    color: Colors.white,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 12.5,
+                  ),
+                ),
+              ),
+              const Spacer(),
+              if (!offline && _floatAlert == 1)
+                Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 8,
+                    vertical: 4,
+                  ),
+                  decoration: BoxDecoration(
+                    color: const Color(0xFFFEE2E2),
+                    borderRadius: BorderRadius.circular(8),
+                  ),
+                  child: const Text(
+                    'FLOAT 15.5cm!',
+                    style: TextStyle(
+                      color: Color(0xFFB91C1C),
+                      fontWeight: FontWeight.bold,
+                      fontSize: 11,
+                    ),
+                  ),
+                ),
+            ],
+          ),
+          const SizedBox(height: 14),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.end,
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      edgeMode
+                          ? 'Prediksi +30 Detik (Edge ESP32)'
+                          : 'Prediksi Ketinggian Air (+30 Detik)',
+                      style: const TextStyle(
+                        fontSize: 12.5,
+                        color: Colors.black54,
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      offline
+                          ? '-- cm'
+                          : '${_activePred30s.toStringAsFixed(1)} cm',
+                      style: TextStyle(
+                        fontSize: 38,
+                        fontWeight: FontWeight.w900,
+                        color: offline ? Colors.grey : riskClr,
+                        height: 1.05,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.end,
+                children: [
+                  Text(
+                    'Laju Naik (10d)',
+                    style: TextStyle(fontSize: 11.5, color: Colors.grey[600]),
+                  ),
+                  Text(
+                    offline
+                        ? '--'
+                        : '${_riseSpeed >= 0 ? '+' : ''}${_riseSpeed.toStringAsFixed(1)} cm',
+                    style: const TextStyle(
+                      fontSize: 18,
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                  if (!offline && !edgeMode)
+                    Text(
+                      'DT diag: $_dtRisk',
+                      style: TextStyle(fontSize: 10.5, color: Colors.grey[500]),
+                    ),
+                ],
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildSensorGrid(bool offline) {
+    return GridView.count(
+      crossAxisCount: 2,
+      shrinkWrap: true,
+      physics: const NeverScrollableScrollPhysics(),
+      crossAxisSpacing: 10,
+      mainAxisSpacing: 10,
+      childAspectRatio: 1.9,
+      children: [
+        _sensorTile(
+          icon: Icons.water,
+          iconColor: const Color(0xFF0284C7),
+          label: 'Tinggi Air Saat Ini',
+          value: offline ? '-- cm' : '${_waterLevelNow.toStringAsFixed(1)} cm',
+          sub: 'Batas bahaya: 15.0 cm',
+        ),
+        _sensorTile(
+          icon: Icons.umbrella,
+          iconColor: const Color(0xFF4F46E5),
+          label: 'Status Hujan (FC-37)',
+          value: offline ? '--' : _rainLabel,
+          sub: offline ? 'ADC: --' : 'ADC: $_rainValue',
+        ),
+        _sensorTile(
+          icon: Icons.water_drop_outlined,
+          iconColor: const Color(0xFF0D9488),
+          label: 'Kelembapan (DHT22)',
+          value: offline ? '-- %' : '${_humidity.toStringAsFixed(1)} %',
+          sub: 'Konteks cuaca',
+        ),
+        _sensorTile(
+          icon: Icons.warning_amber_rounded,
+          iconColor: _floatAlert == 1 && !offline
+              ? const Color(0xFFDC2626)
+              : const Color(0xFF16A34A),
+          label: 'Float Failsafe',
+          value: offline ? '--' : (_floatAlert == 1 ? 'TERPICU' : 'Normal'),
+          sub: 'Sensor mekanis 15.5 cm',
+        ),
+      ],
+    );
+  }
+
+  Widget _sensorTile({
+    required IconData icon,
+    required Color iconColor,
+    required String label,
+    required String value,
+    required String sub,
+  }) {
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: const Color(0xFFE2E8F0)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Row(
+            children: [
+              Icon(icon, size: 16, color: iconColor),
+              const SizedBox(width: 6),
+              Expanded(
+                child: Text(
+                  label,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(fontSize: 11, color: Colors.black54),
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 4),
+          Text(
+            value,
+            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800),
+          ),
+          Text(
+            sub,
+            style: const TextStyle(fontSize: 10.5, color: Colors.black45),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildChartCard(bool offline, Color riskClr) {
+    final now = DateTime.now();
+    final historySpots = <FlSpot>[];
+
+    for (final s in _history) {
+      final relSec = s.timestamp.difference(now).inMilliseconds / 1000.0;
+      if (relSec >= -60.0 && relSec <= 0.5) {
+        historySpots.add(
+          FlSpot(relSec.clamp(-60.0, 0.0), s.levelCm.clamp(0.0, 22.0)),
+        );
+      }
+    }
+
+    final projectionSpots = <FlSpot>[];
+    if (!offline && historySpots.isNotEmpty) {
+      projectionSpots.add(FlSpot(0.0, _waterLevelNow.clamp(0.0, 22.0)));
+      projectionSpots.add(FlSpot(30.0, _activePred30s.clamp(0.0, 22.0)));
+    }
+
+    return Container(
+      padding: const EdgeInsets.all(14),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(color: const Color(0xFFE2E8F0)),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Row(
+            children: [
+              Text(
+                'Grafik Tinggi Air (60d Lalu -> +30d Prediksi)',
+                style: TextStyle(fontWeight: FontWeight.bold, fontSize: 13),
+              ),
+            ],
+          ),
+          const SizedBox(height: 12),
+          SizedBox(
+            height: 205,
+            child: LineChart(
+              LineChartData(
+                minX: -60,
+                maxX: 30,
+                minY: 0,
+                maxY: 22,
+                gridData: const FlGridData(
+                  show: true,
+                  horizontalInterval: 5,
+                  verticalInterval: 30,
+                ),
+                borderData: FlBorderData(
+                  show: true,
+                  border: Border.all(color: const Color(0xFFCBD5E1)),
+                ),
+                extraLinesData: ExtraLinesData(
+                  horizontalLines: [
+                    HorizontalLine(
+                      y: 15.0,
+                      color: const Color(0xFFDC2626),
+                      strokeWidth: 1.6,
+                      dashArray: [6, 4],
+                      label: HorizontalLineLabel(
+                        show: true,
+                        alignment: Alignment.topLeft,
+                        style: const TextStyle(
+                          color: Color(0xFFDC2626),
+                          fontSize: 10,
+                          fontWeight: FontWeight.bold,
+                        ),
+                        labelResolver: (_) => 'Bahaya 15 cm',
+                      ),
+                    ),
+                    HorizontalLine(
+                      y: 10.0,
+                      color: const Color(0xFFD97706).withValues(alpha: 0.6),
+                      strokeWidth: 1.0,
+                      dashArray: [4, 4],
+                    ),
+                  ],
+                  verticalLines: [
+                    VerticalLine(
+                      x: 0.0,
+                      color: Colors.black26,
+                      strokeWidth: 1.0,
+                      dashArray: [3, 3],
+                    ),
+                  ],
+                ),
+                titlesData: FlTitlesData(
+                  topTitles: const AxisTitles(
+                    sideTitles: SideTitles(showTitles: false),
+                  ),
+                  rightTitles: const AxisTitles(
+                    sideTitles: SideTitles(showTitles: false),
+                  ),
+                  leftTitles: AxisTitles(
+                    sideTitles: SideTitles(
+                      showTitles: true,
+                      interval: 5,
+                      reservedSize: 32,
+                      getTitlesWidget: (v, _) => Text(
+                        '${v.toInt()}',
+                        style: const TextStyle(
+                          fontSize: 10,
+                          color: Colors.black54,
+                        ),
+                      ),
+                    ),
+                  ),
+                  bottomTitles: AxisTitles(
+                    sideTitles: SideTitles(
+                      showTitles: true,
+                      interval: 30,
+                      reservedSize: 22,
+                      getTitlesWidget: (v, _) {
+                        String text;
+                        if (v == -60) {
+                          text = '-60d';
+                        } else if (v == -30) {
+                          text = '-30d';
+                        } else if (v == 0) {
+                          text = 'Kini';
+                        } else if (v == 30) {
+                          text = '+30d';
+                        } else {
+                          text = '';
+                        }
+                        return Padding(
+                          padding: const EdgeInsets.only(top: 4),
+                          child: Text(
+                            text,
+                            style: const TextStyle(
+                              fontSize: 10,
+                              color: Colors.black54,
+                            ),
+                          ),
+                        );
+                      },
+                    ),
+                  ),
+                ),
+                lineBarsData: [
+                  LineChartBarData(
+                    spots: historySpots.isEmpty
+                        ? [const FlSpot(0, 0)]
+                        : historySpots,
+                    isCurved: true,
+                    color: offline ? Colors.grey : const Color(0xFF0284C7),
+                    barWidth: 2.6,
+                    dotData: const FlDotData(show: false),
+                    belowBarData: BarAreaData(
+                      show: historySpots.isNotEmpty,
+                      color: (offline ? Colors.grey : const Color(0xFF0284C7))
+                          .withValues(alpha: 0.12),
+                    ),
+                  ),
+                  if (projectionSpots.isNotEmpty)
+                    LineChartBarData(
+                      spots: projectionSpots,
+                      isCurved: false,
+                      color: riskClr,
+                      barWidth: 2.6,
+                      dashArray: [6, 4],
+                      dotData: const FlDotData(show: true),
+                    ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
