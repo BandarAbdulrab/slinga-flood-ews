@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "author": "Kelompok 5 - Desa Slinga Flood EWS (v3 Locked)",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 40, "left": 200, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "ultrasonic1", "top": -110, "left": -40, "attrs": { "distance": "18" } },
+    { "type": "wokwi-potentiometer", "id": "rain_pot", "top": 60, "left": -50, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": 180, "left": -40, "attrs": { "humidity": "82", "temperature": "28" } },
+    { "type": "wokwi-slide-switch", "id": "float_sw", "top": -60, "left": 420, "attrs": {} },
+    { "type": "wokwi-led", "id": "led_g", "top": 40, "left": 470, "attrs": { "color": "green", "label": "LOW" } },
+    { "type": "wokwi-led", "id": "led_y", "top": 100, "left": 470, "attrs": { "color": "yellow", "label": "MED" } },
+    { "type": "wokwi-led", "id": "led_r", "top": 160, "left": 470, "attrs": { "color": "red", "label": "HIGH" } },
+    { "type": "wokwi-resistor", "id": "r_g", "top": 70, "left": 380, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r_y", "top": 130, "left": 380, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r_r", "top": 190, "left": 380, "attrs": { "value": "220" } },
+    { "type": "wokwi-buzzer", "id": "bz1", "top": 230, "left": 440, "attrs": { "volume": "0.5" } }
+  ],
+  "connections": [
+    [ "ultrasonic1:VCC", "esp:3V3", "red", [] ],
+    [ "ultrasonic1:GND", "esp:GND.1", "black", [] ],
+    [ "ultrasonic1:TRIG", "esp:13", "blue", [] ],
+    [ "ultrasonic1:ECHO", "esp:14", "cyan", [] ],
+
+    [ "rain_pot:VCC", "esp:3V3", "red", [] ],
+    [ "rain_pot:GND", "esp:GND.1", "black", [] ],
+    [ "rain_pot:SIG", "esp:34", "purple", [] ],
+
+    [ "dht1:VCC", "esp:3V3", "red", [] ],
+    [ "dht1:GND", "esp:GND.1", "black", [] ],
+    [ "dht1:SDA", "esp:4", "orange", [] ],
+
+    [ "float_sw:2", "esp:25", "teal", [] ],
+    [ "float_sw:3", "esp:GND.2", "black", [] ],
+
+    [ "esp:16", "r_g:1", "green", [] ],
+    [ "r_g:2", "led_g:A", "green", [] ],
+    [ "led_g:C", "esp:GND.2", "black", [] ],
+
+    [ "esp:17", "r_y:1", "gold", [] ],
+    [ "r_y:2", "led_y:A", "gold", [] ],
+    [ "led_y:C", "esp:GND.2", "black", [] ],
+
+    [ "esp:18", "r_r:1", "red", [] ],
+    [ "r_r:2", "led_r:A", "red", [] ],
+    [ "led_r:C", "esp:GND.2", "black", [] ],
+
+    [ "esp:19", "bz1:2", "magenta", [] ],
+    [ "bz1:1", "esp:GND.2", "black", [] ]
+  ],
+  "dependencies": {}
+}

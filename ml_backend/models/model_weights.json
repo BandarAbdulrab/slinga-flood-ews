@@ -1,16 +1,24 @@
 {
   "model_type": "unscaled_linear_regression",
-  "status": "phase0_placeholder",
+  "status": "trained_official",
+  "trained_at": "2026-12-08T21:57:39",
   "sklearn_version": "1.6.1",
-  "b0": 0.0,
-  "b1": 1.0,
-  "b2": 3.0,
-  "b3": 0.0,
+  "cycles_used": 15,
+  "rows_used": 667,
+  "b0": 4.162423,
+  "b1": 0.819895,
+  "b2": 0.663146,
+  "b3": -0.00028,
   "use_humidity": false,
   "b4": 0.0,
   "features": [
     "water_level_now",
     "rise_speed",
     "rain_value"
-  ]
+  ],
+  "logo_mae_mean": 1.382,
+  "logo_mae_sd": 0.605,
+  "logo_rmse_mean": 1.608,
+  "logo_risk_acc_mean": 80.67,
+  "dt_agreement_pct": 83.18
 }

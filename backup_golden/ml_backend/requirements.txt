@@ -1,0 +1,6 @@
+# Pinned to match Google Colab runtime (verified Stage 0A, Step 5)
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+joblib==1.6.0
+paho-mqtt==2.1.0

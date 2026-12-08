@@ -10,7 +10,7 @@
 // ============================================================================
 
 // --------------------- 1. ONE-LINE MODE TOGGLES -----------------------------
-#define WOKWI_SIM 1 // 1 = Wokwi simulator (Wokwi-GUEST + piezo tone)
+#define WOKWI_SIM 0 // 1 = Wokwi simulator (Wokwi-GUEST + piezo tone)
                     // 0 = Real hardware   (Real Wi-Fi + 3.3V LOW-trigger buzzer)
 
 #define USE_LOCAL_BROKER 0 // 0 = Public HiveMQ (broker.hivemq.com)
@@ -21,8 +21,8 @@
 const char *WIFI_SSID = "Wokwi-GUEST";
 const char *WIFI_PASS = "";
 #else
-const char *WIFI_SSID = "YOUR_2_4GHZ_WIFI_SSID";
-const char *WIFI_PASS = "YOUR_WIFI_PASSWORD";
+const char *WIFI_SSID = "Xiaomi 14T Pro (Bandar)";
+const char *WIFI_PASS = "Bandargmail";
 #endif
 
 #if USE_LOCAL_BROKER
@@ -56,19 +56,18 @@ constexpr uint8_t PIN_BUZZER = 19; // Blue 3-Pin Active Buzzer (3.3V, LOW=ON)
 constexpr float TANK_HEIGHT_CM = 21.8f; // Expected ~21.5-22.0 cm
 constexpr unsigned long LOOP_INTERVAL_MS = 2000UL;
 constexpr unsigned long RISK_TIMEOUT_MS = 6000UL; // Switch to Edge Mode if risk silent > 6s
-constexpr unsigned long RECONNECT_MS = 5000UL;
+constexpr unsigned long RECONNECT_MS = 15000UL;
 
 // --------------------- 5. UNSCALED LINEAR REGRESSION WEIGHTS ----------------
-// === PASTE DAY 1 COLAB UNSCALED WEIGHTS HERE (from model_weights.json) ===
-// Phase 0 placeholder = pure linear extrapolation: h(t) + 3 * rise_speed_10s
-constexpr float B0_INTERCEPT = 0.0f;
-constexpr float B1_WATER_LVL = 1.0f;
-constexpr float B2_RISE_SPEED = 3.0f;
-constexpr float B3_RAIN_VAL = 0.0f;
+// Official Day 1 trained weights (15 cycles, sklearn==1.6.1, LOGO MAE 1.38 cm)
+constexpr float B0_INTERCEPT  = 4.162423f;
+constexpr float B1_WATER_LVL  = 0.819895f;
+constexpr float B2_RISE_SPEED = 0.663146f;
+constexpr float B3_RAIN_VAL   = -0.000280f;
 
-// Set to 1 ONLY if Day 1 Colab ablation proves humidity improves LOGO MAE
+// Ablation proved dropping humidity improved LOGO MAE (1.38 vs 1.47 cm)
 #define USE_HUMIDITY_FEATURE 0
-constexpr float B4_HUMIDITY = 0.0f;
+constexpr float B4_HUMIDITY   = 0.000000f;
 
 // --------------------- 6. AUTHORITATIVE RISK THRESHOLDS ---------------------
 constexpr float THRESH_MEDIUM_CM = 10.0f;
@@ -367,7 +366,10 @@ void maintainConnectivityNonBlocking()
 
     if (WiFi.status() != WL_CONNECTED)
     {
-        Serial.printf("[WIFI] Reconnecting to %s...\n", WIFI_SSID);
+        Serial.printf("[WIFI] Status=%d | Reconnecting to %s...\n", WiFi.status(), WIFI_SSID);
+        WiFi.setAutoReconnect(false);
+        WiFi.disconnect(false);
+        delay(100);
 #if WOKWI_SIM
         WiFi.begin(WIFI_SSID, WIFI_PASS, 6);
 #else
@@ -431,6 +433,9 @@ void setup()
     dht.begin();
 
     WiFi.mode(WIFI_STA);
+    WiFi.setAutoReconnect(false);
+    WiFi.disconnect(false);
+    delay(100);
 #if WOKWI_SIM
     WiFi.begin(WIFI_SSID, WIFI_PASS, 6);
 #else

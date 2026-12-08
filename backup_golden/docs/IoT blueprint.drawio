@@ -1,0 +1,128 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="sruzbGGydgYPSjsOyx7K">
+    <mxGraphModel dx="4530" dy="1848" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-2" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="&lt;span class=&quot;selectable-text copyable-text xkrh14z&quot; style=&quot;white-space: pre-wrap;&quot;&gt;rigid flat plate (dry zone) - 46cm in hight&lt;/span&gt;" vertex="1">
+          <mxGeometry height="200" width="820" x="10" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-46" edge="1" parent="Zb9TcoYYdd7MluWD5EH6-2" source="Zb9TcoYYdd7MluWD5EH6-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Zb9TcoYYdd7MluWD5EH6-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-5" parent="Zb9TcoYYdd7MluWD5EH6-2" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="breadboard" vertex="1">
+          <mxGeometry height="120" width="140" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-6" parent="Zb9TcoYYdd7MluWD5EH6-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="3 Leds with their 220&amp;nbsp;Ω resistor each" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-7" parent="Zb9TcoYYdd7MluWD5EH6-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="DHT22" vertex="1">
+          <mxGeometry height="30" width="140" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-8" parent="Zb9TcoYYdd7MluWD5EH6-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="buzzer" vertex="1">
+          <mxGeometry height="30" width="140" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-47" edge="1" parent="Zb9TcoYYdd7MluWD5EH6-2" source="Zb9TcoYYdd7MluWD5EH6-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Zb9TcoYYdd7MluWD5EH6-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-9" parent="Zb9TcoYYdd7MluWD5EH6-2" style="rounded=0;whiteSpace=wrap;html=1;" value="esp32 with its expansion shield" vertex="1">
+          <mxGeometry height="60" width="120" x="350" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-10" parent="Zb9TcoYYdd7MluWD5EH6-2" style="rounded=0;whiteSpace=wrap;html=1;" value="power: adapter through plug through cord extension, or laptop, or powerbank" vertex="1">
+          <mxGeometry height="60" width="120" x="660" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-14" parent="Zb9TcoYYdd7MluWD5EH6-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;br&gt;&lt;span style=&quot;color: rgb(255, 255, 255); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: left; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(27, 29, 30); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;all into the plate or double taped&lt;/span&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="230" x="295" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-15" parent="Zb9TcoYYdd7MluWD5EH6-2" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="smaller module of the FC-37" vertex="1">
+          <mxGeometry height="80" width="80" x="220" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-16" edge="1" parent="Zb9TcoYYdd7MluWD5EH6-2" source="Zb9TcoYYdd7MluWD5EH6-15" style="curved=1;curveGeometry=1;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="Zb9TcoYYdd7MluWD5EH6-5" value="">
+          <mxGeometry height="50" relative="1" width="50" x="-0.1193" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="70" />
+              <mxPoint x="220" y="70" />
+              <mxPoint x="220" y="20" />
+            </Array>
+            <mxPoint x="390" y="110" as="sourcePoint" />
+            <mxPoint x="440" y="60" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-25" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;testing tank&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="390" width="390" x="-920" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-26" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="perforated paper cup (hot glued after cutting into the lid)" vertex="1">
+          <mxGeometry height="80" width="120" x="-690" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-41" edge="1" parent="1" source="Zb9TcoYYdd7MluWD5EH6-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Zb9TcoYYdd7MluWD5EH6-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-850" y="80" />
+              <mxPoint x="100" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-27" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;HC-SR04-P Ultrasonic sensor (into the lid double taped -never on pins-)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="90" width="120" x="-910" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-28" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;direction=west;rotation=-15;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;FC-37 rain pad 20 degrees tilted (hot glued into the corner of the cup and the tank side -never on pins-)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="110" x="-655.61" y="263.37" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-29" edge="1" parent="1" source="Zb9TcoYYdd7MluWD5EH6-25" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="Zb9TcoYYdd7MluWD5EH6-25" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-290" y="620" as="sourcePoint" />
+            <mxPoint x="-240" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-36" connectable="0" parent="Zb9TcoYYdd7MluWD5EH6-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="15cm danger (red tape)" vertex="1">
+          <mxGeometry relative="1" x="-0.0149" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-30" edge="1" parent="1" source="Zb9TcoYYdd7MluWD5EH6-25" style="endArrow=none;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="Zb9TcoYYdd7MluWD5EH6-25" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-290" y="620" as="sourcePoint" />
+            <mxPoint x="-240" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-34" connectable="0" parent="Zb9TcoYYdd7MluWD5EH6-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="10cm alert (black permanent marker)" vertex="1">
+          <mxGeometry relative="1" x="0.0074" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-44" edge="1" parent="1" source="Zb9TcoYYdd7MluWD5EH6-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Zb9TcoYYdd7MluWD5EH6-5">
+          <mxGeometry relative="1" x="0.0015" as="geometry">
+            <Array as="points">
+              <mxPoint x="-197.5" y="410" />
+              <mxPoint x="-197.5" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-37" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="horizontal float switch at 15.5cm" vertex="1">
+          <mxGeometry height="80" width="120" x="-545" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="catch bucket (18 L) - not glued/sealed into anything and nothing glued/sealed into it for draining water after full" vertex="1">
+          <mxGeometry height="290" width="710" x="-970" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-40" edge="1" parent="1" source="Zb9TcoYYdd7MluWD5EH6-25" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=1.002;exitY=0.932;exitDx=0;exitDy=0;exitPerimeter=0;" target="Zb9TcoYYdd7MluWD5EH6-39" value="drain hose (silicon sealed into the testing tank at 2-3cm) with binder clip in the middle for flow control">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-550" y="660" as="sourcePoint" />
+            <mxPoint x="-500" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-45" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="2L water pitcher" vertex="1">
+          <mxGeometry height="80" width="60" x="-550" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="Zb9TcoYYdd7MluWD5EH6-49" edge="1" parent="1" source="Zb9TcoYYdd7MluWD5EH6-15" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Zb9TcoYYdd7MluWD5EH6-28" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-210" y="450" as="sourcePoint" />
+            <mxPoint x="-160" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="h-muTpsSePUCEy-zDzj5-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;span class=&quot;&quot; style=&quot;&quot;&gt;the exact stack order is:&lt;/span&gt;&lt;span class=&quot;&quot; style=&quot;&quot;&gt;Float arm &amp;amp; built-in flange (inside) → Soft silicone gasket → Tank wall → Flat black washer → Black hex nut → Wires exiting (outside).&lt;/span&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="130" x="-520" y="490" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
