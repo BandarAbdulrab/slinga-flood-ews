@@ -1,0 +1,94 @@
+==============================================================================
+SLINGA FLOOD EWS — COMPLETE ML UAS & JOURNAL EVALUATION REPORT
+==============================================================================
+Dataset file         : slinga_dataset_official.csv
+Target shift method  : within-cycle shift(-15) [matched official 667 rows]
+Clean cycles (LOGO)  : 15 ([1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16])
+Total valid rows     : 667
+Class distribution   : LOW=208 (31.2%), MEDIUM=341 (51.1%), HIGH=118 (17.7%)
+
+--- 1. FINAL DEPLOYED REGRESSION EQUATION (FULL CLEAN DATASET) ---
+pred_30s = 4.1624 + (0.8199 * water_level_now) + (0.6631 * rise_speed) + (-0.000280 * rain_value)
+
+--- 2. REGRESSION BENCHMARK & ABLATION (15-FOLD LOGO CV) ---
+Baseline 1 (Persistence) : Fold MAE = 2.27 ± 1.52 cm | Pooled RMSE = 2.88 cm | Pooled R² = 0.5195
+Baseline 2 (3x Extrap.)  : Fold MAE = 1.71 ± 0.77 cm | Pooled RMSE = 2.45 cm | Pooled R² = 0.6514
+Ablation (LR + Humidity) : Fold MAE = 1.47 ± 0.77 cm | ΔMAE = +0.09 cm | Pooled R² = 0.8126
+Main Model (Unscaled LR) : Fold MAE = 1.38 ± 0.60 cm | Fold RMSE = 1.61 ± 0.61 cm
+Main Model (Pooled OOF)  : MAE = 1.37 cm | RMSE = 1.71 cm | R² = 0.8306
+Relative MAE Reduction   : 39.1% vs. Persistence | 19.1% vs. 3x Extrapolation
+
+--- 3. CLASSIFICATION SUMMARY & SAFETY METRICS (POOLED OOF) ---
+LR-Threshold : Fold Acc = 80.7% ± 18.3% | Pooled Acc = 78.7% | Macro-F1 = 76.6%
+DecisionTree : Fold Acc = 78.5% ± 25.8% | Pooled Acc = 79.9% | Macro-F1 = 79.0%
+Inter-Model Agreement (LR vs DT): 85.9%
+Safety Check — LR Critical Misses (True HIGH -> Pred LOW) : 0 | Extreme False Alarms (True LOW -> Pred HIGH): 0
+Safety Check — DT Critical Misses (True HIGH -> Pred LOW) : 0 | Extreme False Alarms (True LOW -> Pred HIGH): 0
+
+--- 4. 3x3 CONFUSION MATRIX: LR-THRESHOLD (Rows=True, Cols=Pred) ---
+             Pred_LOW  Pred_MEDIUM  Pred_HIGH
+True_LOW          200            8          0
+True_MEDIUM        46          246         49
+True_HIGH           0           39         79
+
+Per-Class Report (LR-Threshold):
+              precision    recall  f1-score   support
+
+         LOW      0.813     0.962     0.881       208
+      MEDIUM      0.840     0.721     0.776       341
+        HIGH      0.617     0.669     0.642       118
+
+    accuracy                          0.787       667
+   macro avg      0.757     0.784     0.766       667
+weighted avg      0.792     0.787     0.785       667
+
+
+--- 5. 3x3 CONFUSION MATRIX: DECISION TREE DEPTH=4 (Rows=True, Cols=Pred) ---
+             Pred_LOW  Pred_MEDIUM  Pred_HIGH
+True_LOW          179           29          0
+True_MEDIUM        17          255         69
+True_HIGH           0           19         99
+
+Per-Class Report (Decision Tree depth=4):
+              precision    recall  f1-score   support
+
+         LOW      0.913     0.861     0.886       208
+      MEDIUM      0.842     0.748     0.792       341
+        HIGH      0.589     0.839     0.692       118
+
+    accuracy                          0.799       667
+   macro avg      0.781     0.816     0.790       667
+weighted avg      0.819     0.799     0.804       667
+
+
+--- 6. DECISION TREE HYPERPARAMETER STUDY (max_depth) ---
+max_depth  fold_acc_mean_%  fold_acc_std_%  pooled_acc_%  macro_f1_%  critical_misses  extreme_false_alarms
+        2             83.5            15.5          85.5        82.7                0                     0
+        3             83.1            12.9          85.0        82.3                0                     0
+        4             78.5            25.8          79.9        79.0                0                     0
+        5             75.4            25.8          76.6        75.4                0                     0
+        6             68.7            31.1          70.5        70.3                0                     0
+     None             58.6            33.2          61.0        62.0                2                     1
+
+Decision Tree Feature Importances (depth=4):
+  water_level_now   : 0.9197 (92.0%)
+  rise_speed        : 0.0412 (4.1%)
+  rain_value        : 0.0392 (3.9%)
+
+--- 7. PER-CYCLE LOGO BREAKDOWN (EXPLAINS FOLD VARIANCE) ---
+ cycle_id          scenario  n_rows  max_true_cm   mae_lr  rmse_lr   acc_lr   acc_dt
+        1           drizzle      23          3.2 2.939518 3.009036 1.000000 1.000000
+        2           drizzle      24          5.8 2.325461 2.484289 1.000000 0.791667
+        3            medium      16         11.8 1.664723 1.912079 0.625000 0.625000
+        4            medium      12         11.1 0.784010 1.013202 0.666667 0.416667
+        5      heavy_steady      36         13.1 0.622521 0.837823 0.888889 0.805556
+        6      heavy_steady      33         10.5 1.208009 1.505286 0.787879 0.757576
+        8   heavy_slow_fast      46         15.7 0.900753 1.116073 0.847826 0.891304
+        9 heavy_pause_surge      65         13.5 1.499812 1.873365 0.876923 0.892308
+       10       stable_high      62         13.8 1.692255 1.828030 0.274194 0.000000
+       11       stable_high      41         12.5 1.104051 1.104068 1.000000 1.000000
+       12       stable_high      31         13.5 0.783141 0.783141 1.000000 1.000000
+       13      heavy_steady      48         15.7 0.834824 1.109023 0.812500 0.854167
+       14      heavy_steady      71         19.5 1.336705 1.668237 0.774648 0.873239
+       15   heavy_slow_fast      84         19.2 1.592646 1.994017 0.785714 0.928571
+       16 heavy_pause_surge      75         19.5 1.439508 1.884185 0.760000 0.933333
